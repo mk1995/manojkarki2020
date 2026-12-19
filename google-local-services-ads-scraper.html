@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Local Services Ads Scraper — Leads, Phones, Emails &amp; Response Time | DataFusionX</title>
+  <meta name="description" content="Scrape Google Local Services Ads (GLSA / Google Guaranteed) advertisers with phones, enriched business emails, quote response times, ad pixels, CRM stacks, and live-chat audits.">
+  <meta name="keywords" content="google local services ads scraper, glsa scraper, google guaranteed leads scraper, apify google lsa scraper, plumber hvac leads, response time scraper">
+  <link rel="canonical" href="https://manojkarki2020.com.np/google-local-services-ads-scraper.html">
+  <link rel="icon" href="/assets/img/logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="/assets/img/logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://manojkarki2020.com.np/google-local-services-ads-scraper.html">
+  <meta property="og:title" content="Google Local Services Ads Scraper — Leads, Phones, Emails &amp; Response Time | DataFusionX">
+  <meta property="og:description" content="Scrape Google Local Services Ads (GLSA / Google Guaranteed) advertisers with phones, enriched business emails, quote response times, ad pixels, CRM stacks, and live-chat audits.">
+  <meta property="og:image" content="https://manojkarki2020.com.np/assets/img/logo.jpg">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Google Local Services Ads Scraper",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://manojkarki2020.com.np/google-local-services-ads-scraper.html",
+  "author": {
+    "@type": "Person",
+    "name": "Manoj Karki",
+    "url": "https://manojkarki2020.com.np/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What fields does Google Local Services Ads Scraper extract?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Business name, phone, enriched website emails, website URL, city/state, category, is_paid_ad, is_google_verified, rating, review_count, response_time_minutes, has_live_chat, ad_pixels, and crm_and_tools."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you find advertisers missing live chat or replying slowly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set includeProfileDetails and enrichContacts to true, then filter results where has_live_chat is false or response_time_minutes is 30 or higher."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I run this from n8n, Clay, or Claude MCP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use Apify's run-sync-get-dataset-items endpoint in n8n or Clay, or attach devil_port369-owner/google-local-services-ads-scraper to https://mcp.apify.com/."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>.brand-logo-img { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; border: 1px solid var(--line); }</style>
+</head>
+<body class="bg-grid">
+
+  <header class="site">
+    <div class="wrap nav-inner">
+      <a href="https://manojkarki2020.com.np/" class="brand">
+        <img src="/assets/img/logo.jpg" alt="DataFusionX logo" class="brand-logo-img" width="28" height="28">
+        DATAFUSIONX <span style="color:var(--bone-dim)">//</span> MANOJ KARKI
+      </a>
+      <nav class="desktop-links">
+        <a href="https://manojkarki2020.com.np/#skills">Skills &amp; Stack</a>
+        <a href="/actors.html">All 50 Actors</a>
+        <a href="https://github.com/mk1995/datafusionx-weekly-data-drops" target="_blank" rel="noopener noreferrer">Sample CSVs</a>
+        <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store</a>
+        <a href="https://mk1995.github.io/contact/?source=portfolio&actor=google-local-services-ads-scraper" target="_blank" rel="noopener noreferrer">Direct Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://mk1995.github.io/contact/?source=portfolio&actor=google-local-services-ads-scraper">Custom Build →</a>
+      <button type="button" class="mobile-toggle" id="menuOpen" aria-label="Open Navigation Menu">☰</button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="https://manojkarki2020.com.np/">Home</a>
+    <a href="/actors.html" style="color:var(--moss); font-weight:600;">All 50 Tools</a>
+    <a href="/google-local-services-ads-scraper.html">→ Google LSA Scraper</a>
+    <a href="/thumbtack-scraper.html">→ Thumbtack Scraper</a>
+    <a href="/yelp-scraper.html">→ Yelp Scraper</a>
+    <a href="/website-email-tech-enricher.html">→ Website Email &amp; Tech Enricher</a>
+    <a href="/email-verifier.html">→ Bulk Email Verifier</a>
+    <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store ↗</a>
+    <a class="nav-cta" href="https://mk1995.github.io/contact/?source=portfolio&actor=google-local-services-ads-scraper" style="text-align:center; margin-top:20px;">Custom Build →</a>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="badge">PAY PER EVENT • HIGH-INTENT ADVERTISERS</div>
+      <h1>Google Local Services Ads <span>Scraper</span></h1>
+      <p class="hero-desc">Extract active Google Guaranteed and Google Verified advertisers across plumbing, HVAC, roofing, legal, and 70+ local trades — complete with phone numbers, enriched website emails, quote response times in minutes, ad pixels, and live-chat checks.</p>
+      <div class="hero-actions">
+        <a href="https://apify.com/devil_port369-owner/google-local-services-ads-scraper?fpr=lklf0" target="_blank" rel="noopener noreferrer" class="btn-primary">Run on Apify →</a>
+        <a href="https://github.com/mk1995/datafusionx-weekly-data-drops/blob/main/drops/2026-12-19-google-lsa-plumbers-san-jose/sample_25_rows.csv" target="_blank" rel="noopener noreferrer" class="btn-secondary">Inspect Sample CSV</a>
+        <a href="https://github.com/mk1995/local-services-ads-thumbtack-lead-scraper-cli" target="_blank" rel="noopener noreferrer" class="btn-secondary">Python CLI on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-num">100%</div><div class="stat-lbl">PHONE COVERAGE</div></div>
+        <div class="stat-card"><div class="stat-num">56%</div><div class="stat-lbl">ENRICHED EMAILS</div></div>
+        <div class="stat-card"><div class="stat-num">38.5%</div><div class="stat-lbl">30M+ SLOW REPLIES</div></div>
+        <div class="stat-card"><div class="stat-num">MCP + API</div><div class="stat-lbl">CLAUDE / N8N READY</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Who Uses This Scraper</h2>
+      <p class="section-desc">Built for outbound teams, agencies, and engineers who need clean buying signals instead of raw business names.</p>
+      <div class="features-grid">
+        <div class="feature-card"><h3>AI Receptionist &amp; GHL Agencies</h3><p>Filter Google Guaranteed advertisers who take 30+ minutes to answer quotes and have no live-chat widget on their site.</p></div>
+        <div class="feature-card"><h3>PPC &amp; Local SEO Agencies</h3><p>Target businesses already paying Google per lead and audit their Meta Pixel, Google Tag Manager, and ServiceTitan / Housecall Pro stacks.</p></div>
+        <div class="feature-card"><h3>Cold Outreach &amp; SDR Teams</h3><p>Export clean JSON/CSV with phone, enriched website emails, verified badges, star ratings, and review counts.</p></div>
+        <div class="feature-card"><h3>n8n, Clay &amp; MCP Automation</h3><p>Run on schedule or connect straight into Claude Desktop and Cursor via Apify MCP Server.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="input-output" style="background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="wrap">
+      <h2 class="section-title">Example Input &amp; MCP Config</h2>
+      <p class="section-desc">Run via Apify Console, Python SDK, n8n, Clay, or attach directly to Claude / Cursor via Apify MCP.</p>
+      <div class="code-block">{
+  &quot;search_terms&quot;: [
+    &quot;plumber&quot;
+  ],
+  &quot;location&quot;: [
+    &quot;San Jose, CA&quot;
+  ],
+  &quot;includeProfileDetails&quot;: true,
+  &quot;expandNearbyAreas&quot;: true,
+  &quot;enrichContacts&quot;: true,
+  &quot;addReviews&quot;: false,
+  &quot;max_results&quot;: 40
+}</div>
+      <div class="code-block" style="margin-top:16px;">{
+  &quot;mcpServers&quot;: {
+    &quot;apify&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=devil_port369-owner/google-local-services-ads-scraper&quot;
+    }
+  }
+}</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Quick Answers</h2>
+      <div class="features-grid">
+        <div class="feature-card"><h3>What fields does Google Local Services Ads Scraper extract?</h3><p>Business name, phone, enriched website emails, website URL, city/state, category, is_paid_ad, is_google_verified, rating, review_count, response_time_minutes, has_live_chat, ad_pixels, and crm_and_tools.</p></div>
+        <div class="feature-card"><h3>How do you find advertisers missing live chat or replying slowly?</h3><p>Set includeProfileDetails and enrichContacts to true, then filter results where has_live_chat is false or response_time_minutes is 30 or higher.</p></div>
+        <div class="feature-card"><h3>Can I run this from n8n, Clay, or Claude MCP?</h3><p>Yes. Use Apify&#x27;s run-sync-get-dataset-items endpoint in n8n or Clay, or attach devil_port369-owner/google-local-services-ads-scraper to https://mcp.apify.com/.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Need Custom Fields, Higher Volume, or an n8n Pipeline?</h2>
+      <p>Request a tailored build or one-time dataset extraction directly from Manoj Karki.</p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://apify.com/devil_port369-owner/google-local-services-ads-scraper?fpr=lklf0" target="_blank" rel="noopener noreferrer" class="btn-primary">Run Actor on Apify →</a>
+        <a href="https://mk1995.github.io/contact/?source=portfolio&actor=google-local-services-ads-scraper" class="btn-secondary">Request Custom Build →</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year">2026</span> Manoj Karki (DataFusionX). Production Data Pipelines &amp; AI Agents.
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

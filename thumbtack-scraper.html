@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thumbtack Scraper — Local Contractors, Phones, Emails &amp; Hires | DataFusionX</title>
+  <meta name="description" content="Scrape Thumbtack service pros and contractors with phone numbers, enriched emails, Top Pro badges, verified hire counts, quote response times, and reviews.">
+  <meta name="keywords" content="thumbtack scraper, thumbtack lead scraper, scrape thumbtack contractors, thumbtack emails phones, apify thumbtack scraper">
+  <link rel="canonical" href="https://manojkarki2020.com.np/thumbtack-scraper.html">
+  <link rel="icon" href="/assets/img/logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="/assets/img/logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://manojkarki2020.com.np/thumbtack-scraper.html">
+  <meta property="og:title" content="Thumbtack Scraper — Local Contractors, Phones, Emails &amp; Hires | DataFusionX">
+  <meta property="og:description" content="Scrape Thumbtack service pros and contractors with phone numbers, enriched emails, Top Pro badges, verified hire counts, quote response times, and reviews.">
+  <meta property="og:image" content="https://manojkarki2020.com.np/assets/img/logo.jpg">
+
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Thumbtack Lead Scraper",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://manojkarki2020.com.np/thumbtack-scraper.html",
+  "author": {
+    "@type": "Person",
+    "name": "Manoj Karki",
+    "url": "https://manojkarki2020.com.np/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What buying signals are included in Thumbtack Scraper output?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each record returns num_hires, is_top_pro, is_background_checked, rating, review_count, response_time_minutes, years_in_business, phone, website, and enriched email."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Thumbtack Scraper require a login or cookies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It extracts public Thumbtack pro profiles and optionally visits linked business websites to recover public emails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I inspect sample output?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Download the 25-row San Jose junk removal sample CSV directly from the DataFusionX public samples repository on GitHub."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>.brand-logo-img { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; border: 1px solid var(--line); }</style>
+</head>
+<body class="bg-grid">
+
+  <header class="site">
+    <div class="wrap nav-inner">
+      <a href="https://manojkarki2020.com.np/" class="brand">
+        <img src="/assets/img/logo.jpg" alt="DataFusionX logo" class="brand-logo-img" width="28" height="28">
+        DATAFUSIONX <span style="color:var(--bone-dim)">//</span> MANOJ KARKI
+      </a>
+      <nav class="desktop-links">
+        <a href="https://manojkarki2020.com.np/#skills">Skills &amp; Stack</a>
+        <a href="/actors.html">All 50 Actors</a>
+        <a href="https://github.com/mk1995/datafusionx-weekly-data-drops" target="_blank" rel="noopener noreferrer">Sample CSVs</a>
+        <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store</a>
+        <a href="https://mk1995.github.io/contact/?source=portfolio&actor=thumbtack-lead-scraper" target="_blank" rel="noopener noreferrer">Direct Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://mk1995.github.io/contact/?source=portfolio&actor=thumbtack-lead-scraper">Custom Build →</a>
+      <button type="button" class="mobile-toggle" id="menuOpen" aria-label="Open Navigation Menu">☰</button>
+    </div>
+  </header>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="https://manojkarki2020.com.np/">Home</a>
+    <a href="/actors.html" style="color:var(--moss); font-weight:600;">All 50 Tools</a>
+    <a href="/google-local-services-ads-scraper.html">→ Google LSA Scraper</a>
+    <a href="/thumbtack-scraper.html">→ Thumbtack Scraper</a>
+    <a href="/yelp-scraper.html">→ Yelp Scraper</a>
+    <a href="/website-email-tech-enricher.html">→ Website Email &amp; Tech Enricher</a>
+    <a href="/email-verifier.html">→ Bulk Email Verifier</a>
+    <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store ↗</a>
+    <a class="nav-cta" href="https://mk1995.github.io/contact/?source=portfolio&actor=thumbtack-lead-scraper" style="text-align:center; margin-top:20px;">Custom Build →</a>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="badge">PAY PER EVENT • FROM $2.50 / 1K</div>
+      <h1>Thumbtack Lead <span>Scraper</span></h1>
+      <p class="hero-desc">Pull active Thumbtack contractors across home services, moving, junk removal, landscaping, and remodeling — with Top Pro badges, verified hire counts, quote response times, ratings, and optional website email enrichment.</p>
+      <div class="hero-actions">
+        <a href="https://apify.com/devil_port369-owner/thumbtack-lead-scraper?fpr=lklf0" target="_blank" rel="noopener noreferrer" class="btn-primary">Run on Apify →</a>
+        <a href="https://github.com/mk1995/datafusionx-weekly-data-drops/blob/main/drops/2026-12-19-thumbtack-junk-removal-contractors/sample_25_rows.csv" target="_blank" rel="noopener noreferrer" class="btn-secondary">Inspect Sample CSV</a>
+        <a href="https://github.com/mk1995/local-services-ads-thumbtack-lead-scraper-cli" target="_blank" rel="noopener noreferrer" class="btn-secondary">Python CLI on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-num">$2.50 / 1K</div><div class="stat-lbl">PAY PER EVENT</div></div>
+        <div class="stat-card"><div class="stat-num">83.3%</div><div class="stat-lbl">TOP PROS CAPTURED</div></div>
+        <div class="stat-card"><div class="stat-num">103 MEDIAN</div><div class="stat-lbl">VERIFIED HIRES</div></div>
+        <div class="stat-card"><div class="stat-num">MCP + API</div><div class="stat-lbl">CLAUDE / N8N READY</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Who Uses This Scraper</h2>
+      <p class="section-desc">Built for outbound teams, agencies, and engineers who need clean buying signals instead of raw business names.</p>
+      <div class="features-grid">
+        <div class="feature-card"><h3>B2B Agencies Pitching Contractors</h3><p>Sort pros by num_hires and Top Pro status to focus on established operators with active revenue.</p></div>
+        <div class="feature-card"><h3>Speed-to-Lead &amp; SMS Offers</h3><p>Identify contractors with 60–120+ minute response times who lose quotes to faster competitors.</p></div>
+        <div class="feature-card"><h3>Directory &amp; Marketplace Analysts</h3><p>Track pricing estimates, review counts, licenses, and service categories across US cities.</p></div>
+        <div class="feature-card"><h3>Zero-Login Execution</h3><p>Runs cookie-free on Apify with structured JSON, CSV, and Excel exports.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="input-output" style="background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="wrap">
+      <h2 class="section-title">Example Input &amp; MCP Config</h2>
+      <p class="section-desc">Run via Apify Console, Python SDK, n8n, Clay, or attach directly to Claude / Cursor via Apify MCP.</p>
+      <div class="code-block">{
+  &quot;search_terms&quot;: [
+    &quot;junk removal&quot;
+  ],
+  &quot;location&quot;: [
+    &quot;San Jose, CA&quot;
+  ],
+  &quot;includeProfileDetails&quot;: true,
+  &quot;enrichContacts&quot;: true,
+  &quot;addReviews&quot;: false,
+  &quot;max_results&quot;: 35
+}</div>
+      <div class="code-block" style="margin-top:16px;">{
+  &quot;mcpServers&quot;: {
+    &quot;apify&quot;: {
+      &quot;url&quot;: &quot;https://mcp.apify.com/?tools=devil_port369-owner/thumbtack-lead-scraper&quot;
+    }
+  }
+}</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title">Quick Answers</h2>
+      <div class="features-grid">
+        <div class="feature-card"><h3>What buying signals are included in Thumbtack Scraper output?</h3><p>Each record returns num_hires, is_top_pro, is_background_checked, rating, review_count, response_time_minutes, years_in_business, phone, website, and enriched email.</p></div>
+        <div class="feature-card"><h3>Does Thumbtack Scraper require a login or cookies?</h3><p>No. It extracts public Thumbtack pro profiles and optionally visits linked business websites to recover public emails.</p></div>
+        <div class="feature-card"><h3>Where can I inspect sample output?</h3><p>Download the 25-row San Jose junk removal sample CSV directly from the DataFusionX public samples repository on GitHub.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="cta-box">
+      <h2>Need Custom Fields, Higher Volume, or an n8n Pipeline?</h2>
+      <p>Request a tailored build or one-time dataset extraction directly from Manoj Karki.</p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://apify.com/devil_port369-owner/thumbtack-lead-scraper?fpr=lklf0" target="_blank" rel="noopener noreferrer" class="btn-primary">Run Actor on Apify →</a>
+        <a href="https://mk1995.github.io/contact/?source=portfolio&actor=thumbtack-lead-scraper" class="btn-secondary">Request Custom Build →</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year">2026</span> Manoj Karki (DataFusionX). Production Data Pipelines &amp; AI Agents.
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
