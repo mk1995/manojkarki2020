@@ -1,14 +1,15 @@
 {
+  "updated_at": "2026-12-19",
   "count": 50,
   "total_users": 14120,
-  "total_runs": 1161095,
+  "total_runs": 1161127,
   "actors": [
     {
       "name": "instagram-email-phone-scraper-pay-per-result",
       "title": "Instagram Email & Phone Scraper \u2014 Contact Extractor (No Login)",
       "description": "Bulk Instagram email scraper & phone number contact extractor for cold outreach and influencer partnerships. Input Instagram usernames or URLs; get public email, phone, bio contacts, follower count, category, city & optional live email verification. No login/cookies. From $2.20/1K.",
       "users": 4768,
-      "runs": 116278,
+      "runs": 116289,
       "rating": 4.001393599503179,
       "reviews": 17,
       "categories": [
@@ -140,7 +141,7 @@
       "title": "Instagram Followers Scraper (No Login \u00b7 Export CSV)",
       "description": "Export the public follower list of any Instagram account without login, cookies, or proxies. Get username, full_name, profile URL, verified & private flags as flat JSON, CSV, or Excel. Chain with our Email/Phone Extractor for outreach leads. 4.99\u2605 \u00b7 From $2.80/1K followers.",
       "users": 721,
-      "runs": 4042,
+      "runs": 4043,
       "rating": 4.992649346910767,
       "reviews": 5,
       "categories": [
@@ -204,7 +205,7 @@
       "title": "Instagram Following Scraper \u2014 Export Following List (No Login)",
       "description": "Instagram following scraper \u2014 export the full following list of any public Instagram account with no login or cookies. Built for competitor audience overlap research, influencer discovery, and seed lead lists. Flat CSV, Excel & JSON output (username, full_name, URL, verified). From $2.80/1K.",
       "users": 390,
-      "runs": 51567,
+      "runs": 51583,
       "rating": 5,
       "reviews": 3,
       "categories": [
@@ -315,28 +316,6 @@
       "url": "https://apify.com/devil_port369-owner/instagram-comments-scraper?fpr=lklf0"
     },
     {
-      "name": "web-crawler",
-      "title": "Web Crawler & Semantic Schema Extractor (AI / RAG Ready)",
-      "description": "Depth-controlled web crawler that transforms websites into clean, semantic, schema-enhanced JSON per page. Supports configurable maxDepth, maxLinksPerPage, concurrency & Apify Proxy \u2014 built for AI/RAG pipelines, SEO audits, and content extraction. 5.0\u2605 (8 reviews) \u00b7 From $9.99/1K pages.",
-      "users": 46,
-      "runs": 437,
-      "rating": 5,
-      "reviews": 8,
-      "categories": [
-        "ANALYZE_SEO_AND_MARKETING",
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "BUILD_AI_TRAINING_DATA",
-        "CONVERT_WEB_PAGES_TO_AI_READY_TEXT",
-        "DEVELOPER_AND_TECH",
-        "GENERIC_SCRAPERS",
-        "SEO_ANALYTICS",
-        "AI_TOOLS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/web-crawler?fpr=lklf0"
-    },
-    {
       "name": "amazon-scraper",
       "title": "Amazon Scraper \u2014 Products, Reviews, Best Sellers & ASINs",
       "description": "All-in-one Amazon product, review, best sellers & seller scraper across global Amazon marketplaces \u2014 zero separate proxy costs. Supports search queries, ASINs, seller IDs, category best sellers, ZIP/geocode targeting & price filters in flat JSON/CSV. 5.0\u2605 \u00b7 675+ runs \u00b7 From $2.50/1K.",
@@ -358,6 +337,28 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/amazon-scraper?fpr=lklf0"
+    },
+    {
+      "name": "web-crawler",
+      "title": "Web Crawler & Semantic Schema Extractor (AI / RAG Ready)",
+      "description": "Depth-controlled web crawler that transforms websites into clean, semantic, schema-enhanced JSON per page. Supports configurable maxDepth, maxLinksPerPage, concurrency & Apify Proxy \u2014 built for AI/RAG pipelines, SEO audits, and content extraction. 5.0\u2605 (8 reviews) \u00b7 From $9.99/1K pages.",
+      "users": 46,
+      "runs": 437,
+      "rating": 5,
+      "reviews": 8,
+      "categories": [
+        "ANALYZE_SEO_AND_MARKETING",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "CONVERT_WEB_PAGES_TO_AI_READY_TEXT",
+        "DEVELOPER_AND_TECH",
+        "GENERIC_SCRAPERS",
+        "SEO_ANALYTICS",
+        "AI_TOOLS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/web-crawler?fpr=lklf0"
     },
     {
       "name": "dubizzle-property",
@@ -451,7 +452,7 @@
       "title": "Yelp Scraper \u2014 Business Leads, Phones, Ads & Response Time",
       "description": "Yelp scraper for local business leads by keyword + city or Yelp URLs. Extract phones, websites, ratings, active Yelp Ads (is_advertiser), Request-a-Quote response_time_minutes, local quote counts & optional reviews. Built for GoHighLevel & B2B agencies. 5.0\u2605 \u00b7 From $3.50/1K.",
       "users": 6,
-      "runs": 270,
+      "runs": 274,
       "rating": 5,
       "reviews": 1,
       "categories": [
@@ -544,6 +545,27 @@
       "url": "https://apify.com/devil_port369-owner/github-issues-scraper?fpr=lklf0"
     },
     {
+      "name": "instagram-hashtag-research-scraper",
+      "title": "Instagram Hashtag Research & Generator \u2014 Reach & Counts",
+      "description": "Generate high-performing Instagram hashtags from keywords, Instagram post URLs, or image URLs. Returns exact mediaCount, popularity tier (listCategory/listType), and direct instagramExploreUrl as flat JSON or CSV for social growth and content automation. From $1.00/1K hashtags.",
+      "users": 2,
+      "runs": 131,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
+        "SOCIAL_MEDIA",
+        "INSTAGRAM",
+        "SEO_ANALYTICS",
+        "SOCIAL_POSTS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/instagram-hashtag-research-scraper?fpr=lklf0"
+    },
+    {
       "name": "youtube",
       "title": "YouTube Scraper \u2014 Videos, Shorts, Channels & Contact Emails",
       "description": "All-in-one YouTube scraper for search results, video details, Shorts, and channel metadata \u2014 with optional creator contact/email enrichment (`includeContactEnrichment`). Filter by sort, upload date, duration & country without YouTube API quotas. Flat JSON/CSV. From $1.50/1K.",
@@ -569,6 +591,51 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/youtube?fpr=lklf0"
+    },
+    {
+      "name": "google-maps-scraper",
+      "title": "Google Maps Scraper \u2014 Places, Phones, Emails & Reviews",
+      "description": "Scrape Google Maps local businesses by keyword + city, Place URLs, or Place IDs without Google Places API costs. Extracts names, addresses, phone numbers, websites, ratings, optional reviews, and built-in contact/email enrichment (`includeContactEnrichment`). From $1.20/1K places.",
+      "users": 2,
+      "runs": 101,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "LOCAL_BUSINESS_PROSPECTING",
+        "B2B_AND_COMPANY_DATA",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "GOOGLE",
+        "GOOGLE_MAPS",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/google-maps-scraper?fpr=lklf0"
+    },
+    {
+      "name": "skool-group-reviews-scraper",
+      "title": "Skool Group Reviews Scraper \u2014 Ratings, Feedback & Sentiment",
+      "description": "Scrape Skool community reviews at scale from group URLs or slugs. Extracts star ratings, full review text, reviewer profiles, membership dates, and optional AI sentiment summaries as flat JSON or CSV for course research & VoC analysis. From $0.90/1K reviews.",
+      "users": 2,
+      "runs": 84,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "BRAND_MONITORING",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "ANALYZE_SENTIMENT",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "REVIEW_SITES",
+        "SOCIAL_MEDIA",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/skool-group-reviews-scraper?fpr=lklf0"
     },
     {
       "name": "usa-real-estate-scraper",
@@ -621,41 +688,44 @@
       "url": "https://apify.com/devil_port369-owner/realtor-agent-leads-scraper?fpr=lklf0"
     },
     {
-      "name": "github-repo-scraper",
-      "title": "GitHub Repos Scraper \u2014 Public Repositories by User or Org",
-      "description": "Bulk GitHub repositories scraper for any user or organization (`usernames`) \u2014 no GitHub token required. Extracts owner, name, full_name, description, language, stars, forks, open_issues, topics & license as flat JSON/CSV with fork filtering and sorting. From $1.20/1K repos.",
+      "name": "seo-keywords-finder",
+      "title": "SEO Keywords Finder \u2014 Google Autocomplete & AEO Research",
+      "description": "Bulk Google Autocomplete SEO & AEO keyword research tool. Expand seed keywords with A\u2013Z alphabet & digit suffixes across any country/language, returning exact keyword suggestions and relevance scores in flat JSON or CSV for content & programmatic SEO. From $2.00/1K keywords.",
       "users": 2,
-      "runs": 70,
+      "runs": 77,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
+        "SEARCH_ENGINES_AND_SEO",
+        "GOOGLE",
+        "SEO_ANALYTICS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/seo-keywords-finder?fpr=lklf0"
+    },
+    {
+      "name": "github-trending-repos-scraper",
+      "title": "GitHub Trending Repos Scraper \u2014 Daily, Weekly & Monthly",
+      "description": "Scrape GitHub Trending repositories without a GitHub token. Filter by programming language, spoken language, and daily/weekly/monthly timeframe to get rank, full_name, description, language, stars, forks, stars_today & html_url as flat JSON/CSV for VC sourcing & AI newsletters. From $1.00/1K.",
+      "users": 2,
+      "runs": 72,
       "rating": 0,
       "reviews": 0,
       "categories": [
         "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
         "DEVELOPER_AND_TECH",
         "GITHUB",
-        "CONTACT_DETAILS",
+        "SEARCH_RESULTS",
         "RUN"
       ],
       "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0"
-    },
-    {
-      "name": "github-contributors-scraper",
-      "title": "GitHub Contributors Scraper \u2014 Repo Contributor Lists",
-      "description": "Scrape public GitHub repository contributor lists without an API token. Streams repo_full_name, username, contributions count, type, html_url, avatar_url & site_admin as flat JSON/CSV \u2014 ideal for recruiting domain-expert engineers and DevRel community mapping. From $1.00/1K contributors.",
-      "users": 2,
-      "runs": 70,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
-        "DEVELOPER_AND_TECH",
-        "GITHUB",
-        "PROFILES",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0"
+      "url": "https://apify.com/devil_port369-owner/github-trending-repos-scraper?fpr=lklf0"
     },
     {
       "name": "github-repo-info-scraper",
@@ -698,24 +768,41 @@
       "url": "https://apify.com/devil_port369-owner/github-trending-developers-scraper?fpr=lklf0"
     },
     {
-      "name": "github-trending-repos-scraper",
-      "title": "GitHub Trending Repos Scraper \u2014 Daily, Weekly & Monthly",
-      "description": "Scrape GitHub Trending repositories without a GitHub token. Filter by programming language, spoken language, and daily/weekly/monthly timeframe to get rank, full_name, description, language, stars, forks, stars_today & html_url as flat JSON/CSV for VC sourcing & AI newsletters. From $1.00/1K.",
+      "name": "github-repo-scraper",
+      "title": "GitHub Repos Scraper \u2014 Public Repositories by User or Org",
+      "description": "Bulk GitHub repositories scraper for any user or organization (`usernames`) \u2014 no GitHub token required. Extracts owner, name, full_name, description, language, stars, forks, open_issues, topics & license as flat JSON/CSV with fork filtering and sorting. From $1.20/1K repos.",
       "users": 2,
-      "runs": 72,
+      "runs": 70,
       "rating": 0,
       "reviews": 0,
       "categories": [
         "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_TRENDS",
         "DEVELOPER_AND_TECH",
         "GITHUB",
-        "SEARCH_RESULTS",
+        "CONTACT_DETAILS",
         "RUN"
       ],
       "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-trending-repos-scraper?fpr=lklf0"
+      "url": "https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0"
+    },
+    {
+      "name": "github-contributors-scraper",
+      "title": "GitHub Contributors Scraper \u2014 Repo Contributor Lists",
+      "description": "Scrape public GitHub repository contributor lists without an API token. Streams repo_full_name, username, contributions count, type, html_url, avatar_url & site_admin as flat JSON/CSV \u2014 ideal for recruiting domain-expert engineers and DevRel community mapping. From $1.00/1K contributors.",
+      "users": 2,
+      "runs": 70,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
+        "DEVELOPER_AND_TECH",
+        "GITHUB",
+        "PROFILES",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0"
     },
     {
       "name": "zillow-scraper",
@@ -737,158 +824,6 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/zillow-scraper?fpr=lklf0"
-    },
-    {
-      "name": "google-maps-scraper",
-      "title": "Google Maps Scraper \u2014 Places, Phones, Emails & Reviews",
-      "description": "Scrape Google Maps local businesses by keyword + city, Place URLs, or Place IDs without Google Places API costs. Extracts names, addresses, phone numbers, websites, ratings, optional reviews, and built-in contact/email enrichment (`includeContactEnrichment`). From $1.20/1K places.",
-      "users": 2,
-      "runs": 101,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "LOCAL_BUSINESS_PROSPECTING",
-        "B2B_AND_COMPANY_DATA",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "GOOGLE",
-        "GOOGLE_MAPS",
-        "CONTACT_DETAILS",
-        "PLACES",
-        "REVIEWS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/google-maps-scraper?fpr=lklf0"
-    },
-    {
-      "name": "seo-keywords-finder",
-      "title": "SEO Keywords Finder \u2014 Google Autocomplete & AEO Research",
-      "description": "Bulk Google Autocomplete SEO & AEO keyword research tool. Expand seed keywords with A\u2013Z alphabet & digit suffixes across any country/language, returning exact keyword suggestions and relevance scores in flat JSON or CSV for content & programmatic SEO. From $2.00/1K keywords.",
-      "users": 2,
-      "runs": 77,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_TRENDS",
-        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
-        "SEARCH_ENGINES_AND_SEO",
-        "GOOGLE",
-        "SEO_ANALYTICS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/seo-keywords-finder?fpr=lklf0"
-    },
-    {
-      "name": "skool-group-reviews-scraper",
-      "title": "Skool Group Reviews Scraper \u2014 Ratings, Feedback & Sentiment",
-      "description": "Scrape Skool community reviews at scale from group URLs or slugs. Extracts star ratings, full review text, reviewer profiles, membership dates, and optional AI sentiment summaries as flat JSON or CSV for course research & VoC analysis. From $0.90/1K reviews.",
-      "users": 2,
-      "runs": 84,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "BRAND_MONITORING",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "ANALYZE_SENTIMENT",
-        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
-        "REVIEW_SITES",
-        "SOCIAL_MEDIA",
-        "PROFILES",
-        "REVIEWS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/skool-group-reviews-scraper?fpr=lklf0"
-    },
-    {
-      "name": "instagram-hashtag-research-scraper",
-      "title": "Instagram Hashtag Research & Generator \u2014 Reach & Counts",
-      "description": "Generate high-performing Instagram hashtags from keywords, Instagram post URLs, or image URLs. Returns exact mediaCount, popularity tier (listCategory/listType), and direct instagramExploreUrl as flat JSON or CSV for social growth and content automation. From $1.00/1K hashtags.",
-      "users": 2,
-      "runs": 131,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_TRENDS",
-        "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
-        "SOCIAL_MEDIA",
-        "INSTAGRAM",
-        "SEO_ANALYTICS",
-        "SOCIAL_POSTS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/instagram-hashtag-research-scraper?fpr=lklf0"
-    },
-    {
-      "name": "google-search-scraper",
-      "title": "Google Search Scraper \u2014 Fast & Reliable SERP Data Extractor",
-      "description": "Extract organic search results, titles, URLs, and snippets from Google Search with ease. AI mode search results, SERP results",
-      "users": 1,
-      "runs": 6,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "ANALYZE_SEO_AND_MARKETING",
-        "GENERATE_LEADS",
-        "TRACK_SEARCH_RANKINGS",
-        "SEARCH_ENGINES_AND_SEO",
-        "GOOGLE",
-        "CONTACT_DETAILS",
-        "SEARCH_RESULTS",
-        "SEO_ANALYTICS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0"
-    },
-    {
-      "name": "youtube-comments-scraper",
-      "title": "YouTube Comment Scraper",
-      "description": "Scrape YouTube comments. Extract clean JSON data for SEO, lead generation, competitor monitoring, and market research with contact enrichment. The ultimate YouTube comment scraper.",
-      "users": 1,
-      "runs": 109,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "BRAND_MONITORING",
-        "GENERATE_LEADS",
-        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
-        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
-        "SOCIAL_MEDIA",
-        "YOUTUBE",
-        "COMMENTS",
-        "CONTACT_DETAILS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/youtube-comments-scraper?fpr=lklf0"
-    },
-    {
-      "name": "amazon",
-      "title": "Amazon Global Market Intelligence & FBA Localization Scout",
-      "description": "AI-powered Amazon international market research & FBA expansion scout with Lingo.dev cultural localization. Analyze any Amazon product URL for 14+ target countries with localized review sentiment, competition analysis & profitability metrics. 5.0\u2605 rated.",
-      "users": 1,
-      "runs": 14,
-      "rating": 5,
-      "reviews": 1,
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_PRODUCTS_AND_PRICES",
-        "PRODUCT_SOURCING_AND_PROCUREMENT",
-        "ECOMMERCE",
-        "AMAZON",
-        "PRODUCTS",
-        "SEO_ANALYTICS",
-        "AI_TOOLS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/amazon?fpr=lklf0"
     },
     {
       "name": "devto-article-search-scraper",
@@ -913,6 +848,28 @@
       "url": "https://apify.com/devil_port369-owner/devto-article-search-scraper?fpr=lklf0"
     },
     {
+      "name": "youtube-comments-scraper",
+      "title": "YouTube Comment Scraper",
+      "description": "Scrape YouTube comments. Extract clean JSON data for SEO, lead generation, competitor monitoring, and market research with contact enrichment. The ultimate YouTube comment scraper.",
+      "users": 1,
+      "runs": 109,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "BRAND_MONITORING",
+        "GENERATE_LEADS",
+        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+        "SOCIAL_MEDIA",
+        "YOUTUBE",
+        "COMMENTS",
+        "CONTACT_DETAILS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/youtube-comments-scraper?fpr=lklf0"
+    },
+    {
       "name": "microsoft-markItDown-converter",
       "title": "Microsoft MarkItDown \u2014 PDF, DOCX, PPTX & Excel to Markdown",
       "description": "Cloud API wrapper for Microsoft MarkItDown: convert PDF, DOCX, XLSX, PPTX, and HTML URLs into clean, LLM-ready Markdown with optional image captioning and Key-Value Store export. Zero local install \u2014 built for RAG, AI agents, and n8n/Make document pipelines. From $0.01/file.",
@@ -932,44 +889,6 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/microsoft-markItDown-converter?fpr=lklf0"
-    },
-    {
-      "name": "github-follower-following-scraper",
-      "title": "GitHub Followers & Following Scraper (No API Token)",
-      "description": "Scrape public GitHub followers and following lists for any developer username or profile URL \u2014 no GitHub token needed. Returns source_username, relation, username, id, type, html_url, avatar_url & site_admin as flat CSV/JSON for technical recruiting & developer network analysis. From $1.50/1K.",
-      "users": 1,
-      "runs": 74,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
-        "DEVELOPER_AND_TECH",
-        "GITHUB",
-        "PROFILES",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-follower-following-scraper?fpr=lklf0"
-    },
-    {
-      "name": "github-profile-scraper",
-      "title": "GitHub Profile Scraper \u2013 User Data, Emails & Social Links",
-      "description": "Scrape public GitHub user profiles without a token. Extract bio, company, location, followers, repos count, public email, and emails/social links from bio. Linear JSON for lead gen and talent research.",
-      "users": 1,
-      "runs": 75,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "DEVELOPER_AND_TECH",
-        "GITHUB",
-        "CONTACT_DETAILS",
-        "PROFILES",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-profile-scraper?fpr=lklf0"
     },
     {
       "name": "skool-profile-scraper",
@@ -996,6 +915,109 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/skool-profile-scraper?fpr=lklf0"
+    },
+    {
+      "name": "github-profile-scraper",
+      "title": "GitHub Profile Scraper \u2013 User Data, Emails & Social Links",
+      "description": "Scrape public GitHub user profiles without a token. Extract bio, company, location, followers, repos count, public email, and emails/social links from bio. Linear JSON for lead gen and talent research.",
+      "users": 1,
+      "runs": 75,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "DEVELOPER_AND_TECH",
+        "GITHUB",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/github-profile-scraper?fpr=lklf0"
+    },
+    {
+      "name": "github-follower-following-scraper",
+      "title": "GitHub Followers & Following Scraper (No API Token)",
+      "description": "Scrape public GitHub followers and following lists for any developer username or profile URL \u2014 no GitHub token needed. Returns source_username, relation, username, id, type, html_url, avatar_url & site_admin as flat CSV/JSON for technical recruiting & developer network analysis. From $1.50/1K.",
+      "users": 1,
+      "runs": 74,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "DISCOVER_LEADS_FROM_ENGAGEMENTS",
+        "DEVELOPER_AND_TECH",
+        "GITHUB",
+        "PROFILES",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/github-follower-following-scraper?fpr=lklf0"
+    },
+    {
+      "name": "amazon",
+      "title": "Amazon Global Market Intelligence & FBA Localization Scout",
+      "description": "AI-powered Amazon international market research & FBA expansion scout with Lingo.dev cultural localization. Analyze any Amazon product URL for 14+ target countries with localized review sentiment, competition analysis & profitability metrics. 5.0\u2605 rated.",
+      "users": 1,
+      "runs": 14,
+      "rating": 5,
+      "reviews": 1,
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "PRODUCT_SOURCING_AND_PROCUREMENT",
+        "ECOMMERCE",
+        "AMAZON",
+        "PRODUCTS",
+        "SEO_ANALYTICS",
+        "AI_TOOLS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/amazon?fpr=lklf0"
+    },
+    {
+      "name": "google-search-scraper",
+      "title": "Google Search Scraper \u2014 Fast & Reliable SERP Data Extractor",
+      "description": "Extract organic search results, titles, URLs, and snippets from Google Search with ease. AI mode search results, SERP results",
+      "users": 1,
+      "runs": 6,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "ANALYZE_SEO_AND_MARKETING",
+        "GENERATE_LEADS",
+        "TRACK_SEARCH_RANKINGS",
+        "SEARCH_ENGINES_AND_SEO",
+        "GOOGLE",
+        "CONTACT_DETAILS",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0"
+    },
+    {
+      "name": "thumbtack-lead-scraper",
+      "title": "Thumbtack Scraper \u2014 Local Leads, Phones & Hires ($2.50/1K)",
+      "description": "Thumbtack scraper for local service pros & B2B leads. Extract phone numbers, business emails, websites, socials, exact response_time_minutes, num_hires, Top Pro & license badges, and reviews. Filter slow responders for GoHighLevel & agency outreach. Flat CSV/JSON. From $2.50/1K.",
+      "users": 1,
+      "runs": 3,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "LOCAL_BUSINESS_PROSPECTING",
+        "B2B_AND_COMPANY_DATA",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "CONTACT_DETAILS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/thumbtack-lead-scraper?fpr=lklf0"
     },
     {
       "name": "google-play-store-scraper",
@@ -1043,25 +1065,25 @@
       "url": "https://apify.com/devil_port369-owner/google-play-app-reviews-scraper?fpr=lklf0"
     },
     {
-      "name": "thumbtack-lead-scraper",
-      "title": "Thumbtack Scraper \u2014 Local Leads, Phones & Hires ($2.50/1K)",
-      "description": "Thumbtack scraper for local service pros & B2B leads. Extract phone numbers, business emails, websites, socials, exact response_time_minutes, num_hires, Top Pro & license badges, and reviews. Filter slow responders for GoHighLevel & agency outreach. Flat CSV/JSON. From $2.50/1K.",
+      "name": "google-local-services-ads-scraper",
+      "title": "Google Local Services Ads Scraper \u2014 Leads, Phones & Emails",
+      "description": "Scrape Google Local Services Ads (Google Verified / Google Guaranteed) pros & lawyers by niche and city. Extract phones, emails, websites, response times, years in business, ratings, reviews, installed ad pixels & CRM tools as flat CSV/JSON. Built for GoHighLevel & B2B agencies. From $3.00/1K.",
       "users": 1,
-      "runs": 3,
+      "runs": 1,
       "rating": 0,
       "reviews": 0,
       "categories": [
         "GENERATE_LEADS",
         "LOCAL_BUSINESS_PROSPECTING",
-        "B2B_AND_COMPANY_DATA",
         "MAPS_AND_LOCAL_BUSINESSES",
+        "SEARCH_ENGINES_AND_SEO",
+        "GOOGLE",
         "CONTACT_DETAILS",
-        "PROFILES",
-        "REVIEWS",
+        "PLACES",
         "RUN"
       ],
       "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/thumbtack-lead-scraper?fpr=lklf0"
+      "url": "https://apify.com/devil_port369-owner/google-local-services-ads-scraper?fpr=lklf0"
     },
     {
       "name": "website-contact-tech-enricher",
@@ -1085,27 +1107,6 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/website-contact-tech-enricher?fpr=lklf0"
-    },
-    {
-      "name": "google-local-services-ads-scraper",
-      "title": "Google Local Services Ads Scraper \u2014 Leads, Phones & Emails",
-      "description": "Scrape Google Local Services Ads (Google Verified / Google Guaranteed) pros & lawyers by niche and city. Extract phones, emails, websites, response times, years in business, ratings, reviews, installed ad pixels & CRM tools as flat CSV/JSON. Built for GoHighLevel & B2B agencies. From $3.00/1K.",
-      "users": 1,
-      "runs": 1,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "LOCAL_BUSINESS_PROSPECTING",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "SEARCH_ENGINES_AND_SEO",
-        "GOOGLE",
-        "CONTACT_DETAILS",
-        "PLACES",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/google-local-services-ads-scraper?fpr=lklf0"
     }
   ]
 }

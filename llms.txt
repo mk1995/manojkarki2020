@@ -73,20 +73,20 @@ DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web 
 
 ### GitHub OSINT & Developer Intelligence
 - GitHub Issues Scraper — Repo Issues, Labels & Bug Data: https://apify.com/devil_port369-owner/github-issues-scraper?fpr=lklf0
-- GitHub Repos Scraper — Public Repositories by User or Org: https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0
-- GitHub Contributors Scraper — Repo Contributor Lists: https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0
+- GitHub Trending Repos Scraper — Daily, Weekly & Monthly: https://apify.com/devil_port369-owner/github-trending-repos-scraper?fpr=lklf0
 - GitHub Repo Info Scraper — Stars, Topics, License & Tech: https://apify.com/devil_port369-owner/github-repo-info-scraper?fpr=lklf0
 - GitHub Trending Developers Scraper (No API Token): https://apify.com/devil_port369-owner/github-trending-developers-scraper?fpr=lklf0
-- GitHub Trending Repos Scraper — Daily, Weekly & Monthly: https://apify.com/devil_port369-owner/github-trending-repos-scraper?fpr=lklf0
-- GitHub Followers & Following Scraper (No API Token): https://apify.com/devil_port369-owner/github-follower-following-scraper?fpr=lklf0
+- GitHub Repos Scraper — Public Repositories by User or Org: https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0
+- GitHub Contributors Scraper — Repo Contributor Lists: https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0
 - GitHub Profile Scraper – User Data, Emails & Social Links: https://apify.com/devil_port369-owner/github-profile-scraper?fpr=lklf0
+- GitHub Followers & Following Scraper (No API Token): https://apify.com/devil_port369-owner/github-follower-following-scraper?fpr=lklf0
 
 ### SEO, Search & AI / RAG Tools
 - Web Crawler & Semantic Schema Extractor (AI / RAG Ready): https://apify.com/devil_port369-owner/web-crawler?fpr=lklf0
 - SEO Keywords Finder — Google Autocomplete & AEO Research: https://apify.com/devil_port369-owner/seo-keywords-finder?fpr=lklf0
-- Google Search Scraper — Fast & Reliable SERP Data Extractor: https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0
 - DEV.to Article Search Scraper (Fast & Cheap): https://apify.com/devil_port369-owner/devto-article-search-scraper?fpr=lklf0
 - Microsoft MarkItDown — PDF, DOCX, PPTX & Excel to Markdown: https://apify.com/devil_port369-owner/microsoft-markItDown-converter?fpr=lklf0
+- Google Search Scraper — Fast & Reliable SERP Data Extractor: https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0
 
 # Featured Deep-Dive Guides
 - Google Local Services Ads Scraper: https://manojkarki2020.com.np/google-local-services-ads-scraper.html
