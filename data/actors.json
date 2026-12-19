@@ -1,15 +1,15 @@
 {
   "updated_at": "2026-12-19",
-  "count": 50,
-  "total_users": 14120,
-  "total_runs": 1161127,
+  "count": 51,
+  "total_users": 14122,
+  "total_runs": 1161174,
   "actors": [
     {
       "name": "instagram-email-phone-scraper-pay-per-result",
       "title": "Instagram Email & Phone Scraper \u2014 Contact Extractor (No Login)",
       "description": "Bulk Instagram email scraper & phone number contact extractor for cold outreach and influencer partnerships. Input Instagram usernames or URLs; get public email, phone, bio contacts, follower count, category, city & optional live email verification. No login/cookies. From $2.20/1K.",
       "users": 4768,
-      "runs": 116289,
+      "runs": 116302,
       "rating": 4.001393599503179,
       "reviews": 17,
       "categories": [
@@ -74,8 +74,8 @@
     },
     {
       "name": "instagram-followers-scraper",
-      "title": "Instagram Followers Scraper",
-      "description": "The Instagram Followers Scraper extracts follower data from public Instagram account. Ideal for influencer marketing, audience analysis, and business intelligence. Safe API rates ensure account protection while providing valuable insights.",
+      "title": "Instagram Followers Scraper (No Cookie \u00b7 No Login)",
+      "description": "Instagram followers scraper without cookies or login. Export follower lists from public Instagram accounts to JSON, CSV, or Excel with usernames, IDs & profile stats.",
       "users": 1023,
       "runs": 2968,
       "rating": 4.738983593834667,
@@ -96,9 +96,9 @@
     {
       "name": "email-verifier",
       "title": "Email Verifier & Validator \u2014 Bulk SMTP & Catch-All ($0.95/1K)",
-      "description": "Bulk email verifier & lead list cleaning tool with live SMTP verification, DNS/MX lookup, email bounce check, catch-all, disposable/temporary email & role-account detection. Safe-to-send flags for cold outreach, CRM hygiene & Zapier/n8n fake signup filtering. 4.97\u2605 \u00b7 From $0.95/1K.",
-      "users": 950,
-      "runs": 226607,
+      "description": "Bulk email verifier and email validator for email list verification. Verify email addresses in bulk with live SMTP check, MX lookup, catch-all detection & disposable filtering.",
+      "users": 951,
+      "runs": 226611,
       "rating": 4.969234104523208,
       "reviews": 17,
       "categories": [
@@ -115,8 +115,8 @@
     },
     {
       "name": "tiktok-profile-scraper",
-      "title": "TikTok Profile Scraper \u2014 Creator Emails, Bio & Stats ($2/1K)",
-      "description": "Scrape TikTok user profiles in bulk without login or cookies. Extract creator bios, bio-embedded emails & phone numbers, follower stats, verification status, and profile links as flat JSON, CSV, or Excel. Ideal for TikTok Shop & influencer outreach. 5.0\u2605 \u00b7 From $2.00/1K profiles.",
+      "title": "TikTok Email Scraper & Profile Scraper \u2014 Creator Contacts",
+      "description": "TikTok email scraper and influencer profile scraper. Extract TikTok creator emails, phone numbers, bio links, follower counts & video stats in bulk. No login required.",
       "users": 759,
       "runs": 3952,
       "rating": 5,
@@ -141,7 +141,7 @@
       "title": "Instagram Followers Scraper (No Login \u00b7 Export CSV)",
       "description": "Export the public follower list of any Instagram account without login, cookies, or proxies. Get username, full_name, profile URL, verified & private flags as flat JSON, CSV, or Excel. Chain with our Email/Phone Extractor for outreach leads. 4.99\u2605 \u00b7 From $2.80/1K followers.",
       "users": 721,
-      "runs": 4043,
+      "runs": 4046,
       "rating": 4.992649346910767,
       "reviews": 5,
       "categories": [
@@ -202,10 +202,10 @@
     },
     {
       "name": "instagram-following",
-      "title": "Instagram Following Scraper \u2014 Export Following List (No Login)",
-      "description": "Instagram following scraper \u2014 export the full following list of any public Instagram account with no login or cookies. Built for competitor audience overlap research, influencer discovery, and seed lead lists. Flat CSV, Excel & JSON output (username, full_name, URL, verified). From $2.80/1K.",
+      "title": "Instagram Following Scraper (No Cookie \u00b7 No Login)",
+      "description": "Instagram following scraper without cookies or login. Export complete Instagram following lists, usernames, bios, verified flags & profile metadata in JSON/CSV.",
       "users": 390,
-      "runs": 51583,
+      "runs": 51602,
       "rating": 5,
       "reviews": 3,
       "categories": [
@@ -362,11 +362,11 @@
     },
     {
       "name": "dubizzle-property",
-      "title": "Dubizzle Scraper \u2014 Dubai & UAE Property Real Estate",
-      "description": "Dubizzle property scraper for Dubai, Abu Dhabi, Sharjah & UAE real estate \u2014 apartments, villas & commercial for sale or rent. Extracts price(AED), property_type, city, location, bedrooms, size_sqft, agent_name & agency_name into CSV/JSON. 5.0\u2605 (9 reviews) \u00b7 From $3.50/1K.",
+      "title": "Dubizzle Scraper \u2014 UAE & Dubai Real Estate Property",
+      "description": "Dubizzle scraper for UAE and Dubai real estate listings. Extract property for sale and rent: prices in AED, price per sqft, bedrooms, agent details & emirate locations.",
       "users": 37,
-      "runs": 335,
-      "rating": 5,
+      "runs": 337,
+      "rating": 4.999999999999999,
       "reviews": 9,
       "categories": [
         "GENERATE_LEADS",
@@ -452,7 +452,7 @@
       "title": "Yelp Scraper \u2014 Business Leads, Phones, Ads & Response Time",
       "description": "Yelp scraper for local business leads by keyword + city or Yelp URLs. Extract phones, websites, ratings, active Yelp Ads (is_advertiser), Request-a-Quote response_time_minutes, local quote counts & optional reviews. Built for GoHighLevel & B2B agencies. 5.0\u2605 \u00b7 From $3.50/1K.",
       "users": 6,
-      "runs": 274,
+      "runs": 276,
       "rating": 5,
       "reviews": 1,
       "categories": [
@@ -499,7 +499,7 @@
       "title": "Trustpilot Reviews Scraper \u2014 Sentiment & Companies ($0.99/1K)",
       "description": "Scrape Trustpilot company profiles (TrustScore) and customer reviews by domain, search, or category \u2014 no API key needed. Filter by stars (1\u20135), date, language, verified reviews & replies, with optional AI sentiment analysis. Built for VoC & competitor pain tracking. From $0.99/1K.",
       "users": 3,
-      "runs": 71,
+      "runs": 73,
       "rating": 0,
       "reviews": 0,
       "categories": [
@@ -638,33 +638,11 @@
       "url": "https://apify.com/devil_port369-owner/skool-group-reviews-scraper?fpr=lklf0"
     },
     {
-      "name": "usa-real-estate-scraper",
-      "title": "Realtor Scraper \u2014 US Property Listings & Agent Emails",
-      "description": "Scrape US real estate listings from Realtor.com by city, ZIP, or search URL \u2014 for_sale, for_rent, sold & foreclosures. Get listPrice, beds, baths, sqft, MLS status, address, plus listing agentEmail, agentPhone & brokerName as flat JSON, CSV, or Excel. No API key needed. From $1.75/1K.",
-      "users": 2,
-      "runs": 81,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "GENERATE_LEADS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "REAL_ESTATE",
-        "REALTOR_COM",
-        "CONTACT_DETAILS",
-        "PLACES",
-        "PROFILES",
-        "REAL_ESTATE_LISTINGS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/usa-real-estate-scraper?fpr=lklf0"
-    },
-    {
       "name": "realtor-agent-leads-scraper",
       "title": "Realtor Agent Scraper \u2014 Emails, Phones & MLS Leads",
       "description": "Realtor agent leads scraper for US real estate agents on Realtor.com by city or ZIP code. Export fullName, email, phone, officeName, brokerName, licenseNo, reviewScore, reviewCount & social links as flat CSV/JSON for recruiting, mortgage & SaaS outreach. From $3.20/1K.",
       "users": 2,
-      "runs": 81,
+      "runs": 82,
       "rating": 0,
       "reviews": 0,
       "categories": [
@@ -686,6 +664,28 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/realtor-agent-leads-scraper?fpr=lklf0"
+    },
+    {
+      "name": "usa-real-estate-scraper",
+      "title": "Realtor Scraper \u2014 US Property Listings & Agent Emails",
+      "description": "Scrape US real estate listings from Realtor.com by city, ZIP, or search URL \u2014 for_sale, for_rent, sold & foreclosures. Get listPrice, beds, baths, sqft, MLS status, address, plus listing agentEmail, agentPhone & brokerName as flat JSON, CSV, or Excel. No API key needed. From $1.75/1K.",
+      "users": 2,
+      "runs": 81,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "REAL_ESTATE",
+        "REALTOR_COM",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/usa-real-estate-scraper?fpr=lklf0"
     },
     {
       "name": "seo-keywords-finder",
@@ -728,24 +728,6 @@
       "url": "https://apify.com/devil_port369-owner/github-trending-repos-scraper?fpr=lklf0"
     },
     {
-      "name": "github-repo-info-scraper",
-      "title": "GitHub Repo Info Scraper \u2014 Stars, Topics, License & Tech",
-      "description": "Scrape deep public metadata for any list of GitHub repositories without an API token. Extracts stars, forks, watchers, open_issues, topics, license, language breakdown, homepage URLs, and emails/social links from descriptions in one flat JSON/CSV row per repo. From $1.00/1K repos.",
-      "users": 2,
-      "runs": 71,
-      "rating": 0,
-      "reviews": 0,
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "DEVELOPER_AND_TECH",
-        "GITHUB",
-        "CONTACT_DETAILS",
-        "RUN"
-      ],
-      "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-repo-info-scraper?fpr=lklf0"
-    },
-    {
       "name": "github-trending-developers-scraper",
       "title": "GitHub Trending Developers Scraper (No API Token)",
       "description": "Scrape GitHub Trending developers without an API token. Filter by programming language and daily/weekly/monthly window to export rank, username, name, popular_repo, html_url & avatar_url as flat JSON/CSV for technical recruiting, DevRel, and open-source discovery. From $1.00/1K.",
@@ -768,11 +750,11 @@
       "url": "https://apify.com/devil_port369-owner/github-trending-developers-scraper?fpr=lklf0"
     },
     {
-      "name": "github-repo-scraper",
-      "title": "GitHub Repos Scraper \u2014 Public Repositories by User or Org",
-      "description": "Bulk GitHub repositories scraper for any user or organization (`usernames`) \u2014 no GitHub token required. Extracts owner, name, full_name, description, language, stars, forks, open_issues, topics & license as flat JSON/CSV with fork filtering and sorting. From $1.20/1K repos.",
+      "name": "github-repo-info-scraper",
+      "title": "GitHub Repo Info Scraper \u2014 Stars, Topics, License & Tech",
+      "description": "Scrape deep public metadata for any list of GitHub repositories without an API token. Extracts stars, forks, watchers, open_issues, topics, license, language breakdown, homepage URLs, and emails/social links from descriptions in one flat JSON/CSV row per repo. From $1.00/1K repos.",
       "users": 2,
-      "runs": 70,
+      "runs": 71,
       "rating": 0,
       "reviews": 0,
       "categories": [
@@ -783,7 +765,7 @@
         "RUN"
       ],
       "pricing": "PAY_PER_EVENT",
-      "url": "https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0"
+      "url": "https://apify.com/devil_port369-owner/github-repo-info-scraper?fpr=lklf0"
     },
     {
       "name": "github-contributors-scraper",
@@ -803,6 +785,24 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0"
+    },
+    {
+      "name": "github-repo-scraper",
+      "title": "GitHub Repos Scraper \u2014 Public Repositories by User or Org",
+      "description": "Bulk GitHub repositories scraper for any user or organization (`usernames`) \u2014 no GitHub token required. Extracts owner, name, full_name, description, language, stars, forks, open_issues, topics & license as flat JSON/CSV with fork filtering and sorting. From $1.20/1K repos.",
+      "users": 2,
+      "runs": 70,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DEVELOPER_AND_TECH",
+        "GITHUB",
+        "CONTACT_DETAILS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0"
     },
     {
       "name": "zillow-scraper",
@@ -1000,8 +1000,8 @@
     },
     {
       "name": "thumbtack-lead-scraper",
-      "title": "Thumbtack Scraper \u2014 Local Leads, Phones & Hires ($2.50/1K)",
-      "description": "Thumbtack scraper for local service pros & B2B leads. Extract phone numbers, business emails, websites, socials, exact response_time_minutes, num_hires, Top Pro & license badges, and reviews. Filter slow responders for GoHighLevel & agency outreach. Flat CSV/JSON. From $2.50/1K.",
+      "title": "Thumbtack Scraper \u2014 Local Service Pros, Phones & Hires",
+      "description": "Thumbtack scraper for local service providers by city and category. Extract business names, phones, enriched emails, Top Pro badges, verified hire counts, response times & reviews.",
       "users": 1,
       "runs": 3,
       "rating": 0,
@@ -1066,8 +1066,8 @@
     },
     {
       "name": "google-local-services-ads-scraper",
-      "title": "Google Local Services Ads Scraper \u2014 Leads, Phones & Emails",
-      "description": "Scrape Google Local Services Ads (Google Verified / Google Guaranteed) pros & lawyers by niche and city. Extract phones, emails, websites, response times, years in business, ratings, reviews, installed ad pixels & CRM tools as flat CSV/JSON. Built for GoHighLevel & B2B agencies. From $3.00/1K.",
+      "title": "Google Local Services Ads Scraper \u2014 LSA Leads & Phones",
+      "description": "Google Local Services Ads (LSA) scraper for Google Guaranteed & Verified pros by trade and city. Extract phones, enriched website emails, response times, ratings, reviews & ad pixels.",
       "users": 1,
       "runs": 1,
       "rating": 0,
@@ -1087,10 +1087,10 @@
     },
     {
       "name": "website-contact-tech-enricher",
-      "title": "Website Email Scraper \u2014 Phones, Ad Pixels & Tech Stack",
-      "description": "Enrich B2B website URLs or Apify datasets (Google Maps, Yelp, Thumbtack, Google LSA) with verified emails, MX email providers, phones, social links, Meta/Google/TikTok ad pixels, CRM & Shopify tech stack, and missing live-chat/booking audits. Flat CSV/JSON for Clay, n8n & GoHighLevel.",
+      "title": "Website Email Scraper \u2014 Contact Details & Tech Stack",
+      "description": "Website email scraper and contact details extractor. Crawl any list of URLs or Google Maps websites for emails, phone numbers, social links, DNS MX providers, ad pixels & live-chat checks.",
       "users": 1,
-      "runs": 0,
+      "runs": 1,
       "rating": 0,
       "reviews": 0,
       "categories": [
@@ -1107,6 +1107,28 @@
       ],
       "pricing": "PAY_PER_EVENT",
       "url": "https://apify.com/devil_port369-owner/website-contact-tech-enricher?fpr=lklf0"
+    },
+    {
+      "name": "linkedin-ad-library-scraper",
+      "title": "LinkedIn Ad Library Scraper & B2B Advertiser Lead Finder",
+      "description": "Scrape LinkedIn Ad Library ads & active B2B advertisers by keyword, company, or country. Get ad copy, video URLs, EU impressions, targeting, LinkedIn URLs, plus landing-page emails, MX & tech stack.",
+      "users": 1,
+      "runs": 0,
+      "rating": 0,
+      "reviews": 0,
+      "categories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "B2B_AND_COMPANY_DATA",
+        "SOCIAL_MEDIA",
+        "LINKEDIN",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "SOCIAL_POSTS",
+        "RUN"
+      ],
+      "pricing": "PAY_PER_EVENT",
+      "url": "https://apify.com/devil_port369-owner/linkedin-ad-library-scraper?fpr=lklf0"
     }
   ]
 }
