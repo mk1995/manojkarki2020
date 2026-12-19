@@ -1,5 +1,5 @@
 # robots.txt for manojkarki2020.com.np
-# Managed by Manoj Karki (DataFusionX)
+# Managed by DataFusionX
 
 # Global rule: Allow all crawlers (Search Engine SERPs, AI scrapers, LLM search bots)
 User-agent: *

@@ -3,7 +3,7 @@
 # Last updated: 2026-12-19
 
 # About
-Manoj Karki (DataFusionX / Apify username: devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer building pay-per-event Apify Actors, Model Context Protocol (MCP) connectors, n8n workflows, and B2B lead enrichment pipelines.
+DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer building pay-per-event Apify Actors, Model Context Protocol (MCP) connectors, n8n workflows, and B2B lead enrichment pipelines.
 
 # Primary Links
 - Portfolio & Actor Directory: https://manojkarki2020.com.np/

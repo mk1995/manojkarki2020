@@ -174,7 +174,7 @@ def build_actors_html(catalog: dict) -> str:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>All {count} Apify Actors by DataFusionX — Pay-Per-Event Scrapers (No Monthly Rental)</title>
-  <meta name="description" content="Complete directory of {count} public Apify Actors by Manoj Karki (DataFusionX): Google Local Services Ads, Thumbtack, Yelp, Website Tech Enricher, Instagram, TikTok, Bulk Email Verifier, Real Estate, and GitHub OSINT.">
+  <meta name="description" content="Complete directory of {count} public Apify Actors by DataFusionX: Google Local Services Ads, Thumbtack, Yelp, Website Tech Enricher, Instagram, TikTok, Bulk Email Verifier, Real Estate, and GitHub OSINT.">
   <meta name="keywords" content="apify actors, datafusionx, google local services ads scraper, thumbtack scraper, yelp scraper, website email enricher, instagram scraper, email verifier, zillow scraper, dubizzle scraper">
   <link rel="canonical" href="https://manojkarki2020.com.np/actors.html">
   <link rel="icon" href="/assets/img/logo.jpg" type="image/jpeg">
@@ -218,7 +218,7 @@ def build_actors_html(catalog: dict) -> str:
     <div class="wrap nav-inner">
       <a href="https://manojkarki2020.com.np/" class="brand">
         <img src="/assets/img/logo.jpg" alt="DataFusionX logo" class="brand-logo-img" width="28" height="28">
-        DATAFUSIONX <span style="color:var(--bone-dim)">//</span> MANOJ KARKI
+        DATAFUSIONX
       </a>
       <nav class="desktop-links">
         <a href="https://manojkarki2020.com.np/#skills">Skills &amp; Stack</a>
@@ -238,8 +238,7 @@ def build_actors_html(catalog: dict) -> str:
         </div>
         <a href="https://github.com/mk1995/datafusionx-weekly-data-drops" target="_blank" rel="noopener noreferrer">Sample CSVs</a>
         <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store</a>
-        <a href="/resume.html" style="color:var(--moss);">Resume</a>
-        <a href="https://mk1995.github.io/contact/?source=portfolio" target="_blank" rel="noopener noreferrer">Direct Contact</a>
+<a href="https://mk1995.github.io/contact/?source=portfolio" target="_blank" rel="noopener noreferrer">Direct Contact</a>
       </nav>
       <a class="nav-cta" href="https://mk1995.github.io/contact/?source=actors-page">Start Project →</a>
       <button class="mobile-toggle" id="menuOpen" aria-label="Open Navigation Menu">☰</button>
@@ -260,8 +259,7 @@ def build_actors_html(catalog: dict) -> str:
     <a href="/google-maps-scraper.html">→ Google Maps Scraper</a>
     <a href="https://github.com/mk1995/datafusionx-weekly-data-drops" target="_blank" rel="noopener noreferrer">Sample CSVs ↗</a>
     <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer">Apify Store ↗</a>
-    <a href="/resume.html" style="color:var(--moss);">Resume</a>
-    <a class="nav-cta" href="https://mk1995.github.io/contact/?source=actors-page" style="text-align:center; margin-top:20px;">Start Project →</a>
+<a class="nav-cta" href="https://mk1995.github.io/contact/?source=actors-page" style="text-align:center; margin-top:20px;">Start Project →</a>
   </div>
 
   <section class="hero-center">
@@ -341,7 +339,7 @@ def build_actors_html(catalog: dict) -> str:
   <div class="wrap">
     <div class="cta-box">
       <h2>Need a Custom Actor, MCP Server, or Managed Dataset?</h2>
-      <p>Tell me the target website and exact columns you need. Direct response from Manoj Karki within 12 hours.</p>
+      <p>Tell me the target website and exact columns you need. Direct response from DataFusionX within 12 hours.</p>
       <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
         <a href="https://mk1995.github.io/contact/?source=actors-page" class="btn-primary">Request Custom Build →</a>
         <a href="https://apify.com/devil_port369-owner?fpr=lklf0" target="_blank" rel="noopener noreferrer" class="btn-secondary">Full Apify Store →</a>
@@ -351,7 +349,7 @@ def build_actors_html(catalog: dict) -> str:
 
   <footer>
     <div class="wrap">
-      © <span id="year">2026</span> Manoj Karki (DataFusionX). Production Data Pipelines &amp; AI Agents.
+      © <span id="year">2026</span> DataFusionX. Production Data Pipelines &amp; AI Agents.
     </div>
   </footer>
 
@@ -639,7 +637,7 @@ def build_llms_txt(catalog: dict) -> str:
 # Last updated: {today}
 
 # About
-Manoj Karki (DataFusionX / Apify username: devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer building pay-per-event Apify Actors, Model Context Protocol (MCP) connectors, n8n workflows, and B2B lead enrichment pipelines.
+DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer building pay-per-event Apify Actors, Model Context Protocol (MCP) connectors, n8n workflows, and B2B lead enrichment pipelines.
 
 # Primary Links
 - Portfolio & Actor Directory: https://manojkarki2020.com.np/
@@ -687,7 +685,6 @@ def build_sitemap_xml(today: str) -> str:
         ("https://manojkarki2020.com.np/instagram-comments-scraper.html", "monthly", "0.85"),
         ("https://manojkarki2020.com.np/tiktok-scraper.html", "monthly", "0.85"),
         ("https://manojkarki2020.com.np/google-maps-scraper.html", "monthly", "0.85"),
-        ("https://manojkarki2020.com.np/resume.html", "monthly", "0.8"),
     ]
     rows = []
     for loc, freq, prio in pages:

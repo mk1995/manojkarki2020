@@ -57,9 +57,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const knowledgeBase = [
       { keywords: ['hello', 'hi ', 'hii', 'hey', 'yo', 'namaste'], match: (l) => /^(hi|hii|hey|yo|hello|namaste)\b/.test(l),
-        reply: "Hey! Ask me about Manoj's 50+ Apify Actors (Google LSA, Thumbtack, Yelp, Website Tech Enricher, Instagram, TikTok, Bulk Email Verifier, Real Estate), MCP servers, n8n workflows, or starting a custom project." },
+        reply: "Hey! Ask me about DataFusionX's 50+ Apify Actors (Google LSA, Thumbtack, Yelp, Website Tech Enricher, Instagram, TikTok, Bulk Email Verifier, Real Estate), MCP servers, n8n workflows, or starting a custom project." },
       { keywords: ['who is manoj', 'about manoj', 'who are you', 'who built this', 'who made this', 'your creator', 'about you', 'what is datafusionx'],
-        reply: "Manoj Karki (DataFusionX / devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer with 50+ public pay-per-event Apify Actors, 14.1K+ users, and 1.16M+ runs." },
+        reply: "DataFusionX (devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer with 50+ public pay-per-event Apify Actors, 14.1K+ users, and 1.16M+ runs." },
       { keywords: ['lsa', 'local services', 'google guaranteed', 'plumber', 'hvac'],
         reply: "Google Local Services Ads Scraper pulls active Google Guaranteed advertisers with phones, enriched website emails, quote response times in minutes, ad pixels, CRM stacks, and live-chat checks. Check /google-local-services-ads-scraper.html or inspect the 25-row sample CSV on GitHub." },
       { keywords: ['thumbtack', 'contractor', 'junk removal', 'top pro'],
@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', function () {
       { keywords: ['price', 'pricing', 'cost', 'quote', 'how much', 'budget', 'rate'],
         reply: "All 50 public Actors are pay-per-event with no monthly rental. Custom builds typically start around $250–$500 for simple scrapers up to $2,000–$5,000+ for multi-actor pipelines." },
       { keywords: ['contact', 'reach you', 'whatsapp', 'linkedin', 'talk to manoj', 'get in touch', 'hire'],
-        reply: "Use the intake form on this page or open https://mk1995.github.io/contact/ for a direct reply from Manoj Karki." },
+        reply: "Use the intake form on this page or open https://mk1995.github.io/contact/ for a direct reply from DataFusionX." },
       { keywords: ['thank', 'thanks', 'thx'], reply: "Anytime! Scroll down to the intake form or browse /actors.html." },
       { keywords: ['bye', 'goodbye', 'see you'], reply: "Take care! Come back anytime." }
     ];
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (entry.match && entry.match(lower.trim())) return entry.reply;
         if (entry.keywords.some((kw) => lower.includes(kw))) return entry.reply;
       }
-      return "Good question — ask about a specific scraper (Google LSA, Thumbtack, Yelp, Instagram, Email Verifier, Real Estate), MCP setup, or drop your specs in the intake form for a direct reply from Manoj.";
+      return "Good question — ask about a specific scraper (Google LSA, Thumbtack, Yelp, Instagram, Email Verifier, Real Estate), MCP setup, or drop your specs in the intake form for a direct reply from DataFusionX.";
     }
 
     function handleUserMessage() {
