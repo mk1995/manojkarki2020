@@ -139,8 +139,10 @@ def build_actors_html(catalog: dict) -> str:
         csv_url = SAMPLE_CSVS.get(nm)
 
         meta_parts = ["<div><span>Pay-Per-Event</span></div>"]
-        if users >= 5:
+        if users > 0:
             meta_parts.append(f"<div>{fmt_compact(users)} users</div>")
+        if a.get("runs", 0) > 0:
+            meta_parts.append(f"<div>{fmt_compact(a['runs'])} runs</div>")
         if rating and rating >= 4.0:
             meta_parts.append(f"<div>{rating:.1f} ★</div>")
         meta_html = "".join(meta_parts)
@@ -188,14 +190,26 @@ def build_actors_html(catalog: dict) -> str:
   <link rel="stylesheet" href="assets/css/style.css">
   <style>
     .brand-logo-img {{ width: 28px; height: 28px; border-radius: 7px; object-fit: cover; border: 1px solid var(--line); }}
-    .actor-search-wrap {{ max-width: 560px; margin: 0 auto 18px; }}
-    .actor-search-input {{
-      width: 100%; min-height: 48px; padding: 12px 16px; border-radius: 12px;
+    .actor-controls-row {{ display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; justify-content: center; max-width: 860px; margin: 0 auto 18px; }}
+    .actor-search-wrap {{ flex: 1 1 340px; margin: 0; }}
+    .actor-sort-wrap {{ flex: 0 0 auto; }}
+    .actor-search-input, .actor-select {{
+      width: 100%; min-height: 48px; padding: 11px 14px; border-radius: 12px;
       border: 1px solid var(--line); background: var(--panel); color: var(--bone);
       font-family: inherit; font-size: max(1rem, 1em);
     }}
-    .actor-search-input:focus-visible {{ outline: 2px solid var(--moss); outline-offset: 2px; }}
+    .actor-search-input:focus-visible, .actor-select:focus-visible, .page-btn:focus-visible {{ outline: 2px solid var(--moss); outline-offset: 2px; }}
     .actor-count-meta {{ text-align: center; color: var(--bone-dim); font-size: 13px; margin-bottom: 20px; font-family: 'IBM Plex Mono', monospace; }}
+    .live-sync-pill {{ display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); font-size: 11px; color: var(--moss); margin-left: 8px; vertical-align: middle; }}
+    .pagination-bar {{ display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin-top: 32px; }}
+    .page-btn {{
+      min-width: 42px; min-height: 42px; padding: 8px 14px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--panel); color: var(--bone);
+      font-family: 'IBM Plex Mono', monospace; font-size: 13px; cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }}
+    .page-btn:hover:not(:disabled) {{ border-color: var(--moss); }}
+    .page-btn.active {{ background: var(--moss); color: #05130d; border-color: var(--moss); font-weight: 700; }}
+    .page-btn:disabled {{ opacity: 0.4; cursor: not-allowed; }}
   </style>
 </head>
 <body class="bg-grid">
@@ -275,12 +289,31 @@ def build_actors_html(catalog: dict) -> str:
   </div>
 
   <div class="wrap">
-    <search class="actor-search-wrap">
-      <label for="actorSearch" style="display:block;font-size:12px;color:var(--bone-dim);margin-bottom:6px;">Filter all {count} Actors by platform, field, or niche</label>
-      <input type="search" id="actorSearch" class="actor-search-input" placeholder="Search e.g. thumbtack, yelp, email, instagram, zillow, github..." autocomplete="off" spellcheck="false">
-    </search>
+    <div class="actor-controls-row">
+      <search class="actor-search-wrap">
+        <label for="actorSearch" style="display:block;font-size:12px;color:var(--bone-dim);margin-bottom:6px;">Search Actors by platform, field, or niche</label>
+        <input type="search" id="actorSearch" class="actor-search-input" placeholder="e.g. walmart, thumbtack, yelp, email, instagram, zillow..." autocomplete="off" spellcheck="false">
+      </search>
+      <div class="actor-sort-wrap">
+        <label for="actorSort" style="display:block;font-size:12px;color:var(--bone-dim);margin-bottom:6px;">Sort by</label>
+        <select id="actorSort" class="actor-select">
+          <option value="users" selected>Most Users</option>
+          <option value="runs">Most Runs</option>
+          <option value="rating">Highest Rated</option>
+          <option value="az">Name (A–Z)</option>
+        </select>
+      </div>
+      <div class="actor-sort-wrap">
+        <label for="pageSizeSelect" style="display:block;font-size:12px;color:var(--bone-dim);margin-bottom:6px;">Per page</label>
+        <select id="pageSizeSelect" class="actor-select">
+          <option value="12" selected>12 / page</option>
+          <option value="24">24 / page</option>
+          <option value="999">Show All</option>
+        </select>
+      </div>
+    </div>
     <div class="filter-bar">
-      <button type="button" class="filter-btn active" data-filter="all">All ({count})</button>
+      <button type="button" class="filter-btn active" data-filter="all" id="filterAllBtn">All ({count})</button>
       <button type="button" class="filter-btn" data-filter="local-leads">Local Leads</button>
       <button type="button" class="filter-btn" data-filter="email-tech">Email &amp; Tech</button>
       <button type="button" class="filter-btn" data-filter="instagram">Instagram</button>
@@ -290,14 +323,18 @@ def build_actors_html(catalog: dict) -> str:
       <button type="button" class="filter-btn" data-filter="github-dev">GitHub OSINT</button>
       <button type="button" class="filter-btn" data-filter="ai-seo">AI &amp; SEO</button>
     </div>
-    <div class="actor-count-meta" id="visibleActorCount">Showing {count} of {count} Actors</div>
+    <div class="actor-count-meta">
+      <span id="visibleActorCount">Showing 1–12 of {count} Actors</span>
+      <span id="liveSyncStatus" class="live-sync-pill" aria-live="polite">Syncing live…</span>
+    </div>
   </div>
 
-  <section>
+  <section id="catalogTop">
     <div class="wrap">
       <div class="actor-grid" id="actorGrid">
 {cards_html}
       </div>
+      <nav class="pagination-bar" id="paginationBar" aria-label="Actor catalog pagination"></nav>
     </div>
   </section>
 
@@ -340,26 +377,167 @@ def build_actors_html(catalog: dict) -> str:
   <script src="assets/js/main.js"></script>
   <script>
     (function () {{
-      const searchInput = document.getElementById('actorSearch');
-      const buttons = document.querySelectorAll('.filter-btn');
-      const cards = document.querySelectorAll('.actor-card');
-      const countMeta = document.getElementById('visibleActorCount');
-      let activeFilter = 'all';
+      const USERNAME = 'devil_port369-owner';
+      const AFF = 'fpr=lklf0';
+      const DETAIL_PAGES = {json.dumps(DETAIL_PAGES)};
+      const SAMPLE_CSVS = {json.dumps(SAMPLE_CSVS)};
+      const CAT_LABELS = {{
+        'local-leads': 'LOCAL LEADS',
+        'instagram': 'INSTAGRAM • NO LOGIN',
+        'email-tech': 'EMAIL & ENRICHMENT',
+        'real-estate': 'REAL ESTATE',
+        'social-video': 'SOCIAL & VIDEO',
+        'ecommerce': 'E-COMMERCE & REVIEWS',
+        'github-dev': 'GITHUB OSINT',
+        'ai-seo': 'AI / RAG & SEO'
+      }};
 
-      function applyFilter() {{
+      const grid = document.getElementById('actorGrid');
+      const searchInput = document.getElementById('actorSearch');
+      const sortSelect = document.getElementById('actorSort');
+      const pageSizeSelect = document.getElementById('pageSizeSelect');
+      const buttons = document.querySelectorAll('.filter-btn');
+      const countMeta = document.getElementById('visibleActorCount');
+      const syncPill = document.getElementById('liveSyncStatus');
+      const paginationBar = document.getElementById('paginationBar');
+      const filterAllBtn = document.getElementById('filterAllBtn');
+
+      let activeFilter = 'all';
+      let currentPage = 1;
+      let pageSize = 12;
+      let liveActors = null;
+
+      function fmtCompact(n) {{
+        if (n >= 1000000) return (n / 1000000).toFixed(2).replace(/\\.00$/, '') + 'M';
+        if (n >= 1000) return (n / 1000).toFixed(1).replace(/\\.0$/, '') + 'K';
+        return String(n);
+      }}
+
+      function classify(name, title) {{
+        const s = (name + ' ' + title).toLowerCase();
+        if (/(local-services|thumbtack|yelp|google-maps)/.test(s)) return 'local-leads';
+        if (s.includes('instagram')) return 'instagram';
+        if (/(email-verifier|website-contact-tech)/.test(s)) return 'email-tech';
+        if (/(zillow|realtor|real-estate|dubizzle)/.test(s)) return 'real-estate';
+        if (/(tiktok|youtube|facebook|skool|linkedin)/.test(s)) return 'social-video';
+        if (/(amazon|walmart|trustpilot|google-play|shopify|ebay)/.test(s)) return 'ecommerce';
+        if (s.includes('github')) return 'github-dev';
+        return 'ai-seo';
+      }}
+
+      function esc(str) {{
+        return String(str || '').replace(/[&<>"']/g, (c) => ({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
+      }}
+
+      function renderCard(a) {{
+        const cat = classify(a.name, a.title);
+        const badge = CAT_LABELS[cat] || 'PAY-PER-EVENT';
+        const pricingLabel = (a.pricing === 'PRICE_PER_DATASET_ITEM') ? 'Pay-Per-Result'
+          : (a.pricing === 'FLAT_PRICE_PER_MONTH') ? 'Monthly'
+          : 'Pay-Per-Event';
+        const meta = [`<div><span>${{pricingLabel}}</span></div>`];
+        if (a.users > 0) meta.push(`<div>${{fmtCompact(a.users)}} users</div>`);
+        if (a.runs > 0) meta.push(`<div>${{fmtCompact(a.runs)}} runs</div>`);
+        if (a.rating && a.rating >= 4.0) meta.push(`<div>${{Number(a.rating).toFixed(1)}} ★</div>`);
+
+        const detail = DETAIL_PAGES[a.name];
+        const csvUrl = SAMPLE_CSVS[a.name];
+        const links = [];
+        if (detail) links.push(`<a href="${{detail}}" class="btn-secondary">Guide</a>`);
+        else if (csvUrl) links.push(`<a href="${{csvUrl}}" target="_blank" rel="noopener noreferrer" class="btn-secondary">Sample CSV</a>`);
+        links.push(`<a href="${{esc(a.url)}}" target="_blank" rel="noopener noreferrer" class="btn-primary">Run →</a>`);
+
+        return `<div class="actor-card" data-cat="${{cat}}">
+          <div class="actor-badge">${{badge}}</div>
+          <h3>${{esc(a.title)}}</h3>
+          <p>${{esc((a.description || '').slice(0, 190))}}</p>
+          <div class="actor-meta">${{meta.join('')}}</div>
+          <div class="actor-links">${{links.join('')}}</div>
+        </div>`;
+      }}
+
+      function renderPagination(totalItems, totalPages) {{
+        if (!paginationBar) return;
+        if (totalPages <= 1) {{
+          paginationBar.innerHTML = '';
+          return;
+        }}
+        const parts = [];
+        parts.push(`<button type="button" class="page-btn" data-page="${{currentPage - 1}}" ${{currentPage === 1 ? 'disabled' : ''}}>← Prev</button>`);
+        for (let p = 1; p <= totalPages; p++) {{
+          parts.push(`<button type="button" class="page-btn ${{p === currentPage ? 'active' : ''}}" data-page="${{p}}" ${{p === currentPage ? 'aria-current="page"' : ''}}>${{p}}</button>`);
+        }}
+        parts.push(`<button type="button" class="page-btn" data-page="${{currentPage + 1}}" ${{currentPage === totalPages ? 'disabled' : ''}}>Next →</button>`);
+        paginationBar.innerHTML = parts.join('');
+        paginationBar.querySelectorAll('button[data-page]').forEach((btn) => {{
+          btn.addEventListener('click', () => {{
+            const next = Number(btn.dataset.page);
+            if (!next || next < 1 || next > totalPages) return;
+            currentPage = next;
+            applyView();
+            const top = document.getElementById('catalogTop');
+            if (top) top.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
+          }});
+        }});
+      }}
+
+      function applyView() {{
         const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-        let shown = 0;
-        cards.forEach((card) => {{
+        const sortBy = sortSelect ? sortSelect.value : 'users';
+
+        if (liveActors) {{
+          let filtered = liveActors.filter((a) => {{
+            const cat = classify(a.name, a.title);
+            const catOk = activeFilter === 'all' || cat === activeFilter;
+            const blob = (a.name + ' ' + a.title + ' ' + a.description + ' ' + cat).toLowerCase();
+            return catOk && (!q || blob.includes(q));
+          }});
+
+          filtered.sort((a, b) => {{
+            if (sortBy === 'runs') return (b.runs - a.runs) || (b.users - a.users);
+            if (sortBy === 'rating') return ((b.rating || 0) - (a.rating || 0)) || (b.users - a.users);
+            if (sortBy === 'az') return a.title.localeCompare(b.title);
+            return (b.users - a.users) || (b.runs - a.runs);
+          }});
+
+          const total = filtered.length;
+          const totalPages = Math.max(1, Math.ceil(total / pageSize));
+          if (currentPage > totalPages) currentPage = totalPages;
+          const start = (currentPage - 1) * pageSize;
+          const slice = filtered.slice(start, start + pageSize);
+
+          grid.innerHTML = slice.length
+            ? slice.map(renderCard).join('')
+            : '<p style="grid-column:1/-1;text-align:center;color:var(--bone-dim);padding:32px 0;">No Actors match that filter. Try clearing the search box.</p>';
+
+          if (countMeta) {{
+            countMeta.textContent = total
+              ? `Showing ${{start + 1}}–${{Math.min(start + pageSize, total)}} of ${{total}} Actors (Page ${{currentPage}} of ${{totalPages}})`
+              : 'Showing 0 Actors';
+          }}
+          renderPagination(total, totalPages);
+          return;
+        }}
+
+        // Fallback pagination over static pre-rendered HTML cards before live fetch completes
+        const cards = Array.from(grid.querySelectorAll('.actor-card'));
+        const matched = cards.filter((card) => {{
           const catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
           const qOk = !q || (card.dataset.search || '').includes(q);
-          if (catOk && qOk) {{
-            card.style.display = 'flex';
-            shown++;
-          }} else {{
-            card.style.display = 'none';
-          }}
+          return catOk && qOk;
         }});
-        if (countMeta) countMeta.textContent = 'Showing ' + shown + ' of ' + cards.length + ' Actors';
+        const total = matched.length;
+        const totalPages = Math.max(1, Math.ceil(total / pageSize));
+        if (currentPage > totalPages) currentPage = totalPages;
+        const start = (currentPage - 1) * pageSize;
+        const visibleSet = new Set(matched.slice(start, start + pageSize));
+        cards.forEach((c) => {{ c.style.display = visibleSet.has(c) ? 'flex' : 'none'; }});
+        if (countMeta) {{
+          countMeta.textContent = total
+            ? `Showing ${{start + 1}}–${{Math.min(start + pageSize, total)}} of ${{total}} Actors (Page ${{currentPage}} of ${{totalPages}})`
+            : 'Showing 0 Actors';
+        }}
+        renderPagination(total, totalPages);
       }}
 
       buttons.forEach((btn) => {{
@@ -367,10 +545,52 @@ def build_actors_html(catalog: dict) -> str:
           buttons.forEach((b) => b.classList.remove('active'));
           btn.classList.add('active');
           activeFilter = btn.dataset.filter;
-          applyFilter();
+          currentPage = 1;
+          applyView();
         }});
       }});
-      if (searchInput) searchInput.addEventListener('input', applyFilter);
+      if (searchInput) searchInput.addEventListener('input', () => {{ currentPage = 1; applyView(); }});
+      if (sortSelect) sortSelect.addEventListener('change', () => {{ currentPage = 1; applyView(); }});
+      if (pageSizeSelect) pageSizeSelect.addEventListener('change', () => {{ pageSize = Number(pageSizeSelect.value) || 12; currentPage = 1; applyView(); }});
+
+      // Apply immediate pagination to static HTML on first paint
+      applyView();
+
+      // Live real-time sync directly from Apify Public Store API (auto-adds new Actors + live per-actor stats!)
+      fetch(`https://api.apify.com/v2/store?username=${{USERNAME}}&limit=100`)
+        .then((r) => r.ok ? r.json() : null)
+        .then((payload) => {{
+          const items = payload && payload.data && payload.data.items;
+          if (!Array.isArray(items) || !items.length) return;
+          liveActors = items.map((x) => {{
+            const st = x.stats || {{}};
+            return {{
+              name: x.name,
+              title: x.title || x.name,
+              description: x.description || '',
+              users: st.totalUsers || 0,
+              runs: st.totalRuns || 0,
+              rating: st.actorReviewRating || 0,
+              reviews: st.actorReviewCount || 0,
+              pricing: (x.currentPricingInfo && x.currentPricingInfo.pricingModel) || 'PAY_PER_EVENT',
+              url: `https://apify.com/${{USERNAME}}/${{x.name}}?${{AFF}}`
+            }};
+          }});
+          const totUsers = liveActors.reduce((s, a) => s + a.users, 0);
+          const totRuns = liveActors.reduce((s, a) => s + a.runs, 0);
+          const elA = document.getElementById('liveActorCount');
+          const elU = document.getElementById('liveUserCount');
+          const elR = document.getElementById('liveRunCount');
+          if (elA) elA.textContent = liveActors.length + '+';
+          if (elU && totUsers > 0) elU.textContent = fmtCompact(totUsers) + '+';
+          if (elR && totRuns > 0) elR.textContent = fmtCompact(totRuns) + '+';
+          if (filterAllBtn) filterAllBtn.textContent = `All (${{liveActors.length}})`;
+          if (syncPill) syncPill.textContent = `Live · ${{liveActors.length}} Actors synced`;
+          applyView();
+        }})
+        .catch(() => {{
+          if (syncPill) syncPill.textContent = 'Cached snapshot';
+        }});
     }})();
   </script>
 </body>

@@ -3,26 +3,42 @@
    ===================================================== */
 
 document.addEventListener('DOMContentLoaded', function () {
-  // Live Apify public Store stats refresh (zero token required)
+  // Live Apify public Store stats refresh (totals + per-actor cards, zero token required)
   function fmtCompact(n) {
-    if (n >= 1000000) return (n / 1000000).toFixed(2).replace(/\.00$/, '') + 'M+';
-    if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K+';
-    return n + '+';
+    if (n >= 1000000) return (n / 1000000).toFixed(2).replace(/\.00$/, '') + 'M';
+    if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
+    return String(n);
   }
   const elA = document.getElementById('liveActorCount');
   const elU = document.getElementById('liveUserCount');
   const elR = document.getElementById('liveRunCount');
-  if (elA || elU || elR) {
+  const statEls = document.querySelectorAll('[data-actor-stat]');
+  const ratingEls = document.querySelectorAll('[data-actor-rating]');
+  if (elA || elU || elR || statEls.length || ratingEls.length) {
     fetch('https://api.apify.com/v2/store?username=devil_port369-owner&limit=100')
       .then((r) => (r.ok ? r.json() : null))
       .then((payload) => {
         const items = payload && payload.data && payload.data.items;
         if (!Array.isArray(items) || !items.length) return;
+        const byName = new Map(items.map((x) => [x.name, x]));
         const users = items.reduce((s, a) => s + ((a.stats && a.stats.totalUsers) || 0), 0);
         const runs = items.reduce((s, a) => s + ((a.stats && a.stats.totalRuns) || 0), 0);
         if (elA) elA.textContent = items.length + '+';
-        if (elU && users > 0) elU.textContent = fmtCompact(users);
-        if (elR && runs > 0) elR.textContent = fmtCompact(runs);
+        if (elU && users > 0) elU.textContent = fmtCompact(users) + '+';
+        if (elR && runs > 0) elR.textContent = fmtCompact(runs) + '+';
+        statEls.forEach((el) => {
+          const item = byName.get(el.dataset.actorStat);
+          if (!item || !item.stats) return;
+          const u = item.stats.totalUsers || 0;
+          const r = item.stats.totalRuns || 0;
+          if (u > 0 && r > 0) el.textContent = `${fmtCompact(u)} users · ${fmtCompact(r)} runs`;
+          else if (u > 0) el.textContent = `${fmtCompact(u)} users`;
+        });
+        ratingEls.forEach((el) => {
+          const item = byName.get(el.dataset.actorRating);
+          const rating = item && item.stats && item.stats.actorReviewRating;
+          if (rating && rating > 0) el.textContent = `★ ${Number(rating).toFixed(1)}`;
+        });
       })
       .catch(() => {});
   }
