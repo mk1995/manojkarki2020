@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "count": 51,
-  "total_users": 14122,
-  "total_runs": 1161174,
+  "total_users": 14135,
+  "total_runs": 1161428,
   "actors": [
     {
       "name": "instagram-email-phone-scraper-pay-per-result",
       "title": "Instagram Email & Phone Scraper \u2014 Contact Extractor (No Login)",
       "description": "Bulk Instagram email scraper & phone number contact extractor for cold outreach and influencer partnerships. Input Instagram usernames or URLs; get public email, phone, bio contacts, follower count, category, city & optional live email verification. No login/cookies. From $2.20/1K.",
-      "users": 4768,
-      "runs": 116302,
+      "users": 4777,
+      "runs": 116421,
       "rating": 4.001393599503179,
       "reviews": 17,
       "categories": [
@@ -27,8 +27,8 @@
     },
     {
       "name": "instagram-scraper",
-      "title": "Instagram Scraper",
-      "description": "Scrape Instagram user's profile details along with  Email/Phone details. Instagram scraper cheapest best fastest and 100% uptime.",
+      "title": "Instagram Scraper \u2014 Profiles, Emails, Phones & Bios (No Login)",
+      "description": "Instagram Scraper (Profiles, Emails, Phones & Bios) without cookies or login. Extracts username, full name, external url, city name into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. 4.58\u2605 (12 reviews). From $2.25/1K results",
       "users": 2343,
       "runs": 179100,
       "rating": 4.582021764250207,
@@ -51,10 +51,10 @@
     },
     {
       "name": "instagram-email-phone-scraper",
-      "title": "Instagram Email Phone Scraper",
-      "description": "Scrape Instagram email phone and many more data from any public Instagram profile. Perfect for marketers, analysts, and businesses seeking actionable social media intelligence. It also scrape emails and phone from many other sources.",
-      "users": 1184,
-      "runs": 20376,
+      "title": "Instagram Email Phone Scraper \u2014 Bio Emails, Phones & Business",
+      "description": "Instagram Email Phone Scraper (Bio Emails, Phones & Business Info). Extracts username, full name, public email, city name into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $2.00/1K results (Starter/Bronze $2.90/1K; zero monthly",
+      "users": 1187,
+      "runs": 20381,
       "rating": 1.6596489458615484,
       "reviews": 14,
       "categories": [
@@ -98,7 +98,7 @@
       "title": "Email Verifier & Validator \u2014 Bulk SMTP & Catch-All ($0.95/1K)",
       "description": "Bulk email verifier and email validator for email list verification. Verify email addresses in bulk with live SMTP check, MX lookup, catch-all detection & disposable filtering.",
       "users": 951,
-      "runs": 226611,
+      "runs": 226613,
       "rating": 4.969234104523208,
       "reviews": 17,
       "categories": [
@@ -118,7 +118,7 @@
       "title": "TikTok Email Scraper & Profile Scraper \u2014 Creator Contacts",
       "description": "TikTok email scraper and influencer profile scraper. Extract TikTok creator emails, phone numbers, bio links, follower counts & video stats in bulk. No login required.",
       "users": 759,
-      "runs": 3952,
+      "runs": 3954,
       "rating": 5,
       "reviews": 6,
       "categories": [
@@ -140,8 +140,8 @@
       "name": "instagram-follower",
       "title": "Instagram Followers Scraper (No Login \u00b7 Export CSV)",
       "description": "Export the public follower list of any Instagram account without login, cookies, or proxies. Get username, full_name, profile URL, verified & private flags as flat JSON, CSV, or Excel. Chain with our Email/Phone Extractor for outreach leads. 4.99\u2605 \u00b7 From $2.80/1K followers.",
-      "users": 721,
-      "runs": 4046,
+      "users": 722,
+      "runs": 4073,
       "rating": 4.992649346910767,
       "reviews": 5,
       "categories": [
@@ -182,11 +182,11 @@
     },
     {
       "name": "instagram-followings-scraper",
-      "title": "Instagram Followings Scraper",
-      "description": "The Instagram Followings Scraper extracts following data from public Instagram account. Ideal for influencer marketing, audience analysis, and business intelligence. Safe API rates ensure account protection while providing valuable insights.",
+      "title": "Instagram Following Scraper \u2014 Export Followings & Audience",
+      "description": "Instagram Following Scraper (Export Followings & Audience List) without cookies or login. Extracts username, full name, url, is verified into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. 4.86\u2605 (6 reviews). From $1.70/1K results (Starter/Bronze",
       "users": 434,
       "runs": 4576,
-      "rating": 4.8625555573794434,
+      "rating": 4.862555557379443,
       "reviews": 6,
       "categories": [
         "GENERATE_LEADS",
@@ -205,7 +205,7 @@
       "title": "Instagram Following Scraper (No Cookie \u00b7 No Login)",
       "description": "Instagram following scraper without cookies or login. Export complete Instagram following lists, usernames, bios, verified flags & profile metadata in JSON/CSV.",
       "users": 390,
-      "runs": 51602,
+      "runs": 51698,
       "rating": 5,
       "reviews": 3,
       "categories": [
@@ -228,11 +228,11 @@
     },
     {
       "name": "instagram-profile-scraper---custom",
-      "title": "Instagram Profile Scraper - Custom",
-      "description": "Scrape Instagram profile data fast and reliably. Extract essential profile metrics including full name, bio, follower count, total posts, profile picture URL, location, and verified status. Perfect for lead generation, market research, and social media analytics without coding required.",
+      "title": "Instagram Profile Scraper \u2014 Bulk Bios, Followers & Posts",
+      "description": "Instagram Profile Scraper (Bulk Bios, Followers & Posts) without cookies or login. Extracts username, full name, followers, biography into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. 5.0\u2605 (6 reviews). From $2.00/1K results",
       "users": 188,
       "runs": 522939,
-      "rating": 4.999999999999999,
+      "rating": 5,
       "reviews": 6,
       "categories": [
         "GENERATE_LEADS",
@@ -250,8 +250,8 @@
     },
     {
       "name": "instagram-scraper-ppe",
-      "title": "Instagram Scraper PPE",
-      "description": "Scrape Instagram user's profile details along with  Email/Phone details.",
+      "title": "Instagram Profile Scraper \u2014 Emails, Phones, Bios & Posts",
+      "description": "Instagram Profile Scraper (Emails, Phones, Bios & Posts) without cookies or login. Extracts username, full name, external url, city name into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. 5.0\u2605 (5 reviews). From $2.00/1K results",
       "users": 185,
       "runs": 923,
       "rating": 4.999999999999999,
@@ -384,11 +384,11 @@
     },
     {
       "name": "bulk-instagram-following-scraper",
-      "title": "Bulk Instagram Following - No cookies required!",
-      "description": "The fastest and most reliable Instagram Following Scraper on Apify. Extract complete \"Following\" lists in bulk from multiple Instagram accounts without cookies, blocks, or rate limits.",
+      "title": "Bulk Instagram Following Scraper \u2014 Export Following Lists",
+      "description": "Bulk Instagram Following Scraper (Export Following Lists) without cookies or login. Extracts username, full name, creator username, stories into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. 5.0\u2605 (3 reviews). From $2.80/1K results",
       "users": 20,
       "runs": 247,
-      "rating": 5,
+      "rating": 4.999999999999999,
       "reviews": 3,
       "categories": [
         "GENERATE_LEADS",
@@ -404,8 +404,8 @@
     },
     {
       "name": "facebook-page-posts-comments-scraper",
-      "title": "Facebook Page Posts & Comments Scraper",
-      "description": "Scrape public Facebook Page, profile, and Group posts with comments and replies. Bulk URLs, date filters, no login. Structured JSON for brand monitoring, sentiment, and research.",
+      "title": "Facebook Posts Scraper \u2014 Page Posts, Comments & Reactions",
+      "description": "Facebook Posts Scraper (Page Posts, Comments & Reactions) without cookies or login. Extracts page name, text, permalink, comment count into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $1.00/1K results",
       "users": 19,
       "runs": 75,
       "rating": 0,
@@ -425,8 +425,8 @@
     },
     {
       "name": "instagram-posts",
-      "title": "Instagram Post Reel Scraper \u2014 No Login No Cookies",
-      "description": "Scrape any public Instagram post or Reel by URL. Extract likes, comments, captions, hashtags, music, tagged users & video links. No login. No API key. Clean JSON output. Instagram post scraper cheapest fastest scraper. Instagram Post /Reel Scraper \u2014 No Login, No Cookies, No API Key",
+      "title": "Instagram Post Reel Scraper \u2014 Captions, Views, Likes & Media",
+      "description": "Instagram Post Reel Scraper (Captions, Views, Likes & Media) without cookies or login. Extracts total likes, total comments, post caption, owner username into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $2.00/1K results (Starter/Bronze",
       "users": 11,
       "runs": 273,
       "rating": 5,
@@ -452,7 +452,7 @@
       "title": "Yelp Scraper \u2014 Business Leads, Phones, Ads & Response Time",
       "description": "Yelp scraper for local business leads by keyword + city or Yelp URLs. Extract phones, websites, ratings, active Yelp Ads (is_advertiser), Request-a-Quote response_time_minutes, local quote counts & optional reviews. Built for GoHighLevel & B2B agencies. 5.0\u2605 \u00b7 From $3.50/1K.",
       "users": 6,
-      "runs": 276,
+      "runs": 277,
       "rating": 5,
       "reviews": 1,
       "categories": [
@@ -475,11 +475,11 @@
     },
     {
       "name": "instagram-comments",
-      "title": "Bulk Instagram Comments Scraper - No cookies required",
-      "description": "Scrape Instagram comments at scale from any public post, reel, or TV content. Extract engagement data, commenter profiles, sentiment insights, and detailed comment metadata in seconds.",
+      "title": "Instagram Comments Scraper \u2014 Bulk Post & Reel Comment Export",
+      "description": "Instagram Comments Scraper (Bulk Post & Reel Comment Export) without cookies or login. Extracts username, text, comment like count, comment id into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $1.80/1K results (Starter/Bronze $2.60/1K; zero",
       "users": 5,
       "runs": 183,
-      "rating": 4.999999999999999,
+      "rating": 5.000000000000001,
       "reviews": 2,
       "categories": [
         "BRAND_MONITORING",
@@ -849,8 +849,8 @@
     },
     {
       "name": "youtube-comments-scraper",
-      "title": "YouTube Comment Scraper",
-      "description": "Scrape YouTube comments. Extract clean JSON data for SEO, lead generation, competitor monitoring, and market research with contact enrichment. The ultimate YouTube comment scraper.",
+      "title": "YouTube Comments Scraper \u2014 Replies, Likes & Creator Emails",
+      "description": "YouTube Comments Scraper (Replies, Likes & Creator Emails) without cookies or login. Extracts comment id, text, author name, video url into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $0.95/1K results (Starter/Bronze $1.25/1K; zero monthly",
       "users": 1,
       "runs": 109,
       "rating": 0,
@@ -918,8 +918,8 @@
     },
     {
       "name": "github-profile-scraper",
-      "title": "GitHub Profile Scraper \u2013 User Data, Emails & Social Links",
-      "description": "Scrape public GitHub user profiles without a token. Extract bio, company, location, followers, repos count, public email, and emails/social links from bio. Linear JSON for lead gen and talent research.",
+      "title": "GitHub Profile Scraper \u2014 Developer Emails, Company & Links",
+      "description": "GitHub Profile Scraper (Developer Emails, Company & Links) without cookies or login. Extracts username, name, company, location into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $1.00/1K results (Starter/Bronze $1.30/1K; zero monthly",
       "users": 1,
       "runs": 75,
       "rating": 0,
@@ -978,8 +978,8 @@
     },
     {
       "name": "google-search-scraper",
-      "title": "Google Search Scraper \u2014 Fast & Reliable SERP Data Extractor",
-      "description": "Extract organic search results, titles, URLs, and snippets from Google Search with ease. AI mode search results, SERP results",
+      "title": "Google Search Scraper \u2014 SERP Results, Snippets, Ads & Emails",
+      "description": "Google Search Scraper (SERP Results, Snippets, Ads & Emails). Extracts title, link, displayed link, sitelinks into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $1.45/1K results (Starter/Bronze $1.99/1K; zero monthly subscription).",
       "users": 1,
       "runs": 6,
       "rating": 0,
@@ -1003,7 +1003,7 @@
       "title": "Thumbtack Scraper \u2014 Local Service Pros, Phones & Hires",
       "description": "Thumbtack scraper for local service providers by city and category. Extract business names, phones, enriched emails, Top Pro badges, verified hire counts, response times & reviews.",
       "users": 1,
-      "runs": 3,
+      "runs": 5,
       "rating": 0,
       "reviews": 0,
       "categories": [
@@ -1021,8 +1021,8 @@
     },
     {
       "name": "google-play-store-scraper",
-      "title": "Google Play Store Scraper \u2014 Apps, Details & Developer Contact",
-      "description": "Scrape Google Play apps by keyword, category, or top chart. Extract ratings, downloads, screenshots, developer name, email, and website. Multi-country localization. Ideal for ASO, competitor research, and Android app lead generation.",
+      "title": "Google Play Store Scraper \u2014 Apps, Ratings & Developer Emails",
+      "description": "Google Play Store Scraper (Apps, Ratings & Developer Emails). Extracts title, category, category id, content rating into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $1.99/1K results (Starter/Bronze $3.15/1K; zero monthly subscription).",
       "users": 1,
       "runs": 2,
       "rating": 0,
@@ -1045,8 +1045,8 @@
     },
     {
       "name": "google-play-app-reviews-scraper",
-      "title": "Google Play Reviews Scraper \u2014 Ratings, Replies & App Feedback",
-      "description": "Extract Google Play user reviews with ratings, text, dates, app versions, helpful votes, and developer responses. Multi-country support. Built for VoC analysis, ASO, and product research.",
+      "title": "Google Play Reviews Scraper \u2014 Ratings, Replies & Feedback",
+      "description": "Google Play Reviews Scraper (Ratings, Replies & Feedback). Extracts reviewer name, rating, review text, likes into clean flat JSON, CSV, or Excel. Ready for Apify API, Python, n8n, Make, Clay & MCP AI agents. From $0.85/1K results (Starter/Bronze $1.00/1K; zero monthly subscription).",
       "users": 1,
       "runs": 1,
       "rating": 0,

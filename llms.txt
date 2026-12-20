@@ -1,6 +1,6 @@
 # llms.txt
 # https://manojkarki2020.com.np/llms.txt
-# Last updated: 2026-12-19
+# Last updated: 2026-12-20
 
 # About
 DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web Scraping & Data Pipeline Engineer building pay-per-event Apify Actors, Model Context Protocol (MCP) connectors, n8n workflows, and B2B lead enrichment pipelines.
@@ -34,20 +34,20 @@ DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web 
 
 ### Instagram Scrapers (Cookie-Free / No Login)
 - Instagram Email & Phone Scraper — Contact Extractor (No Login): https://apify.com/devil_port369-owner/instagram-email-phone-scraper-pay-per-result?fpr=lklf0
-- Instagram Scraper: https://apify.com/devil_port369-owner/instagram-scraper?fpr=lklf0
-- Instagram Email Phone Scraper: https://apify.com/devil_port369-owner/instagram-email-phone-scraper?fpr=lklf0
+- Instagram Scraper — Profiles, Emails, Phones & Bios (No Login): https://apify.com/devil_port369-owner/instagram-scraper?fpr=lklf0
+- Instagram Email Phone Scraper — Bio Emails, Phones & Business: https://apify.com/devil_port369-owner/instagram-email-phone-scraper?fpr=lklf0
 - Instagram Followers Scraper (No Cookie · No Login): https://apify.com/devil_port369-owner/instagram-followers-scraper?fpr=lklf0
 - Instagram Followers Scraper (No Login · Export CSV): https://apify.com/devil_port369-owner/instagram-follower?fpr=lklf0
 - Instagram Profile Scraper — Bio, Emails, Followers & Posts: https://apify.com/devil_port369-owner/instagram-complete-profile-scraper-ppr?fpr=lklf0
-- Instagram Followings Scraper: https://apify.com/devil_port369-owner/instagram-followings-scraper?fpr=lklf0
+- Instagram Following Scraper — Export Followings & Audience: https://apify.com/devil_port369-owner/instagram-followings-scraper?fpr=lklf0
 - Instagram Following Scraper (No Cookie · No Login): https://apify.com/devil_port369-owner/instagram-following?fpr=lklf0
-- Instagram Profile Scraper - Custom: https://apify.com/devil_port369-owner/instagram-profile-scraper---custom?fpr=lklf0
-- Instagram Scraper PPE: https://apify.com/devil_port369-owner/instagram-scraper-ppe?fpr=lklf0
+- Instagram Profile Scraper — Bulk Bios, Followers & Posts: https://apify.com/devil_port369-owner/instagram-profile-scraper---custom?fpr=lklf0
+- Instagram Profile Scraper — Emails, Phones, Bios & Posts: https://apify.com/devil_port369-owner/instagram-scraper-ppe?fpr=lklf0
 - Instagram Posts Scraper — Bulk Posts & Reels (No Login): https://apify.com/devil_port369-owner/instagram-posts-scraper?fpr=lklf0
 - Instagram Comments Scraper — Posts & Reels ($1.25/1K): https://apify.com/devil_port369-owner/instagram-comments-scraper?fpr=lklf0
-- Bulk Instagram Following - No cookies required!: https://apify.com/devil_port369-owner/bulk-instagram-following-scraper?fpr=lklf0
-- Instagram Post Reel Scraper — No Login No Cookies: https://apify.com/devil_port369-owner/instagram-posts?fpr=lklf0
-- Bulk Instagram Comments Scraper - No cookies required: https://apify.com/devil_port369-owner/instagram-comments?fpr=lklf0
+- Bulk Instagram Following Scraper — Export Following Lists: https://apify.com/devil_port369-owner/bulk-instagram-following-scraper?fpr=lklf0
+- Instagram Post Reel Scraper — Captions, Views, Likes & Media: https://apify.com/devil_port369-owner/instagram-posts?fpr=lklf0
+- Instagram Comments Scraper — Bulk Post & Reel Comment Export: https://apify.com/devil_port369-owner/instagram-comments?fpr=lklf0
 - Instagram Hashtag Research & Generator — Reach & Counts: https://apify.com/devil_port369-owner/instagram-hashtag-research-scraper?fpr=lklf0
 
 ### Real Estate Scrapers (US & Dubai/UAE)
@@ -58,18 +58,18 @@ DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web 
 
 ### Social Media, Video & Community Scrapers
 - TikTok Email Scraper & Profile Scraper — Creator Contacts: https://apify.com/devil_port369-owner/tiktok-profile-scraper?fpr=lklf0
-- Facebook Page Posts & Comments Scraper: https://apify.com/devil_port369-owner/facebook-page-posts-comments-scraper?fpr=lklf0
+- Facebook Posts Scraper — Page Posts, Comments & Reactions: https://apify.com/devil_port369-owner/facebook-page-posts-comments-scraper?fpr=lklf0
 - YouTube Scraper — Videos, Shorts, Channels & Contact Emails: https://apify.com/devil_port369-owner/youtube?fpr=lklf0
 - Skool Group Reviews Scraper — Ratings, Feedback & Sentiment: https://apify.com/devil_port369-owner/skool-group-reviews-scraper?fpr=lklf0
-- YouTube Comment Scraper: https://apify.com/devil_port369-owner/youtube-comments-scraper?fpr=lklf0
+- YouTube Comments Scraper — Replies, Likes & Creator Emails: https://apify.com/devil_port369-owner/youtube-comments-scraper?fpr=lklf0
 - Skool Scraper — Member Profiles, Websites & Groups: https://apify.com/devil_port369-owner/skool-profile-scraper?fpr=lklf0
 
 ### E-Commerce, App Store & Review Scrapers
 - Amazon Scraper — Products, Reviews, Best Sellers & ASINs: https://apify.com/devil_port369-owner/amazon-scraper?fpr=lklf0
 - Trustpilot Reviews Scraper — Sentiment & Companies ($0.99/1K): https://apify.com/devil_port369-owner/trustpilot-reviews?fpr=lklf0
 - Amazon Global Market Intelligence & FBA Localization Scout: https://apify.com/devil_port369-owner/amazon?fpr=lklf0
-- Google Play Store Scraper — Apps, Details & Developer Contact: https://apify.com/devil_port369-owner/google-play-store-scraper?fpr=lklf0
-- Google Play Reviews Scraper — Ratings, Replies & App Feedback: https://apify.com/devil_port369-owner/google-play-app-reviews-scraper?fpr=lklf0
+- Google Play Store Scraper — Apps, Ratings & Developer Emails: https://apify.com/devil_port369-owner/google-play-store-scraper?fpr=lklf0
+- Google Play Reviews Scraper — Ratings, Replies & Feedback: https://apify.com/devil_port369-owner/google-play-app-reviews-scraper?fpr=lklf0
 
 ### GitHub OSINT & Developer Intelligence
 - GitHub Issues Scraper — Repo Issues, Labels & Bug Data: https://apify.com/devil_port369-owner/github-issues-scraper?fpr=lklf0
@@ -78,7 +78,7 @@ DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web 
 - GitHub Repo Info Scraper — Stars, Topics, License & Tech: https://apify.com/devil_port369-owner/github-repo-info-scraper?fpr=lklf0
 - GitHub Contributors Scraper — Repo Contributor Lists: https://apify.com/devil_port369-owner/github-contributors-scraper?fpr=lklf0
 - GitHub Repos Scraper — Public Repositories by User or Org: https://apify.com/devil_port369-owner/github-repo-scraper?fpr=lklf0
-- GitHub Profile Scraper – User Data, Emails & Social Links: https://apify.com/devil_port369-owner/github-profile-scraper?fpr=lklf0
+- GitHub Profile Scraper — Developer Emails, Company & Links: https://apify.com/devil_port369-owner/github-profile-scraper?fpr=lklf0
 - GitHub Followers & Following Scraper (No API Token): https://apify.com/devil_port369-owner/github-follower-following-scraper?fpr=lklf0
 
 ### SEO, Search & AI / RAG Tools
@@ -86,7 +86,7 @@ DataFusionX (DataFusionX / Apify username: devil_port369-owner) is a Senior Web 
 - SEO Keywords Finder — Google Autocomplete & AEO Research: https://apify.com/devil_port369-owner/seo-keywords-finder?fpr=lklf0
 - DEV.to Article Search Scraper (Fast & Cheap): https://apify.com/devil_port369-owner/devto-article-search-scraper?fpr=lklf0
 - Microsoft MarkItDown — PDF, DOCX, PPTX & Excel to Markdown: https://apify.com/devil_port369-owner/microsoft-markItDown-converter?fpr=lklf0
-- Google Search Scraper — Fast & Reliable SERP Data Extractor: https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0
+- Google Search Scraper — SERP Results, Snippets, Ads & Emails: https://apify.com/devil_port369-owner/google-search-scraper?fpr=lklf0
 - LinkedIn Ad Library Scraper & B2B Advertiser Lead Finder: https://apify.com/devil_port369-owner/linkedin-ad-library-scraper?fpr=lklf0
 
 # Featured Deep-Dive Guides
